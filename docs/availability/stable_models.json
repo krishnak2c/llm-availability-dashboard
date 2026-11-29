@@ -1,30 +1,23 @@
 {
-  "updated": "2026-11-28T23:39:09.240382+00:00",
+  "updated": "2026-11-29T07:22:00.611339+00:00",
   "providers": {
     "groq": {
       "name": "Groq",
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
-        },
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "vision",
-            "reasoning"
+            "reasoning",
+            "prompt_caching"
           ],
-          "params_b": 27.0
+          "params_b": 120.0
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -41,18 +34,25 @@
           "params_b": 20.0
         },
         {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "reasoning",
-            "prompt_caching"
+            "vision",
+            "reasoning"
           ],
-          "params_b": 120.0
+          "params_b": 27.0
+        },
+        {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
         }
       ],
       "error": null
@@ -194,6 +194,20 @@
             "reasoning"
           ],
           "params_b": 20.0
+        }
+      ],
+      "error": null
+    },
+    "llm7": {
+      "name": "LLM7",
+      "url": "https://llm7.io",
+      "models": [
+        {
+          "id": "codestral-latest",
+          "name": "codestral-latest",
+          "context": 32000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         }
       ],
       "error": null
