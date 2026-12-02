@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:01:35.191351+00:00",
+  "updated": "2026-12-02T15:05:49.463248+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -18,13 +18,6 @@
           "context": 262144,
           "limits": "20 req/min · 50 req/day",
           "params_b": 1.7
-        },
-        {
-          "id": "particle-ai/particle-1:free",
-          "name": "Particle AI: Particle-1 (free)",
-          "context": 1048576,
-          "limits": "20 req/min · 50 req/day",
-          "params_b": null
         },
         {
           "id": "recursive/flint-v1.0:free",
@@ -85,10 +78,13 @@
         {
           "id": "minimaxai/minimax-m3.1-flash",
           "name": "minimaxai/minimax-m3.1-flash",
-          "context": null,
+          "context": 1048576,
           "limits": "40 req/min",
           "capabilities": [
-            "function_calling"
+            "function_calling",
+            "response_schema",
+            "vision",
+            "reasoning"
           ],
           "params_b": null
         },
@@ -125,16 +121,11 @@
           "params_b": 8.0
         },
         {
-          "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-          "name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+          "id": "nvidia/nemotron-3-ultra-550b-a55b",
+          "name": "nvidia/nemotron-3-ultra-550b-a55b",
           "context": null,
           "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": 120.0
+          "params_b": 550.0
         },
         {
           "id": "nvidia/riva-translate-4b-instruct-v2",
@@ -415,13 +406,6 @@
           "context": 262144,
           "limits": "free tier",
           "params_b": 1.7
-        },
-        {
-          "id": "particle-ai/particle-1:free",
-          "name": "Particle AI: Particle-1 (free)",
-          "context": 1048576,
-          "limits": "free tier",
-          "params_b": null
         },
         {
           "id": "recursive/flint-v1.0:free",
