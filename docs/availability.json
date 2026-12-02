@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:00:24.327678+00:00",
+  "updated": "2026-12-02T12:30:37.717325+00:00",
   "providers": {
     "groq": {
       "openai/gpt-oss-120b": {
@@ -8,7 +8,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": null,
         "samples_7d": 84,
-        "samples_30d": 346,
+        "samples_30d": 347,
         "p50_latency_ms": 281,
         "p95_latency_ms": 560,
         "hourly_uptime": [
@@ -109,7 +109,7 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.559556+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.548290+00:00",
         "last_status": "ok"
       },
       "openai/gpt-oss-20b": {
@@ -118,7 +118,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": null,
         "samples_7d": 84,
-        "samples_30d": 346,
+        "samples_30d": 347,
         "p50_latency_ms": 276,
         "p95_latency_ms": 468,
         "hourly_uptime": [
@@ -219,7 +219,7 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.334739+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.638541+00:00",
         "last_status": "ok"
       },
       "qwen/qwen3.8-27b": {
@@ -886,11 +886,11 @@
       },
       "nvidia/nemotron-3-ultra-550b-a55b:free": {
         "uptime_7d": 0.244,
-        "uptime_30d": 0.2461,
+        "uptime_30d": 0.2457,
         "rate_limited_7d": 125,
         "down_reason_7d": "rate_limited",
         "samples_7d": 168,
-        "samples_30d": 699,
+        "samples_30d": 700,
         "p50_latency_ms": 610,
         "p95_latency_ms": 3153,
         "hourly_uptime": [
@@ -991,8 +991,8 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:15.239453+00:00",
-        "last_status": "ok"
+        "last_probe_ts": "2026-12-02T12:30:27.499079+00:00",
+        "last_status": "rate_limited"
       },
       "cohere/north-mini-code:free": {
         "uptime_7d": null,
@@ -2646,11 +2646,11 @@
       },
       "particle-ai/particle-1:free": {
         "uptime_7d": 0.122,
-        "uptime_30d": 0.1421,
-        "rate_limited_7d": 148,
+        "uptime_30d": 0.1418,
+        "rate_limited_7d": 147,
         "down_reason_7d": "rate_limited",
         "samples_7d": 205,
-        "samples_30d": 542,
+        "samples_30d": 543,
         "p50_latency_ms": 348,
         "p95_latency_ms": 825,
         "hourly_uptime": [
@@ -2751,7 +2751,7 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.222746+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.416952+00:00",
         "last_status": "not_found"
       },
       "apodex/apodex-1.1-mini:free": {
@@ -2979,8 +2979,8 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "bad_response",
-        "samples_7d": 35,
-        "samples_30d": 35,
+        "samples_7d": 36,
+        "samples_30d": 36,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -3034,7 +3034,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -3081,19 +3081,19 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.235906+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.435827+00:00",
         "last_status": "bad_response"
       }
     },
     "mistral": {
       "voxtral-small-2507": {
-        "uptime_7d": 0.0725,
-        "uptime_30d": 0.5223,
+        "uptime_7d": 0.0761,
+        "uptime_30d": 0.5232,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
         "samples_7d": 276,
-        "samples_30d": 538,
-        "p50_latency_ms": 391,
+        "samples_30d": 539,
+        "p50_latency_ms": 389,
         "p95_latency_ms": 608,
         "hourly_uptime": [
           {
@@ -3145,7 +3145,7 @@
             "total": 10
           },
           {
-            "ok": 3,
+            "ok": 4,
             "total": 14
           },
           {
@@ -3193,7 +3193,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.437551+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.659171+00:00",
         "last_status": "ok"
       },
       "mistral-code-latest": {
@@ -8810,10 +8810,230 @@
     "ollama": {
       "gemma4:31b": {
         "uptime_7d": 0.0,
-        "uptime_30d": 0.166,
+        "uptime_30d": 0.1656,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
+        "samples_7d": 42,
+        "samples_30d": 471,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          }
+        ],
+        "last_probe_ts": "2026-12-02T12:30:27.899078+00:00",
+        "last_status": "quota_exhausted"
+      },
+      "nemotron-3-nano:30b": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.1447,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "bad_response",
+        "samples_7d": 42,
+        "samples_30d": 463,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          }
+        ],
+        "last_probe_ts": "2026-12-02T12:30:27.555161+00:00",
+        "last_status": "bad_response"
+      },
+      "nemotron-3-super": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.1638,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "quota_exhausted",
+        "samples_7d": 42,
         "samples_30d": 470,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -8868,7 +9088,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -8915,236 +9135,16 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.748251+00:00",
-        "last_status": "quota_exhausted"
-      },
-      "nemotron-3-nano:30b": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.145,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "bad_response",
-        "samples_7d": 41,
-        "samples_30d": 462,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          }
-        ],
-        "last_probe_ts": "2026-12-02T12:00:14.495361+00:00",
-        "last_status": "bad_response"
-      },
-      "nemotron-3-super": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.1642,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 469,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          }
-        ],
-        "last_probe_ts": "2026-12-02T12:00:14.972713+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.914137+00:00",
         "last_status": "quota_exhausted"
       },
       "nemotron-3-ultra": {
         "uptime_7d": 0.0,
-        "uptime_30d": 0.1603,
+        "uptime_30d": 0.16,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 474,
+        "samples_7d": 42,
+        "samples_30d": 475,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -9198,7 +9198,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -9245,16 +9245,16 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.726788+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.749391+00:00",
         "last_status": "quota_exhausted"
       },
       "gpt-oss:20b": {
         "uptime_7d": 0.0,
-        "uptime_30d": 0.1653,
+        "uptime_30d": 0.1649,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 472,
+        "samples_7d": 42,
+        "samples_30d": 473,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -9308,7 +9308,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -9355,16 +9355,16 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.299532+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.532518+00:00",
         "last_status": "quota_exhausted"
       },
       "gpt-oss:120b": {
         "uptime_7d": 0.0,
-        "uptime_30d": 0.1653,
+        "uptime_30d": 0.1649,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 472,
+        "samples_7d": 42,
+        "samples_30d": 473,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -9418,7 +9418,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -9465,7 +9465,7 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.534423+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.728511+00:00",
         "last_status": "quota_exhausted"
       },
       "beam": {
@@ -9801,12 +9801,12 @@
         "last_status": "not_found"
       },
       "kilo-auto/free": {
-        "uptime_7d": 0.0128,
-        "uptime_30d": 0.4383,
+        "uptime_7d": 0.0096,
+        "uptime_30d": 0.4375,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
         "samples_7d": 312,
-        "samples_30d": 575,
+        "samples_30d": 576,
         "p50_latency_ms": 5470,
         "p95_latency_ms": 6252,
         "hourly_uptime": [
@@ -9859,7 +9859,7 @@
             "total": 14
           },
           {
-            "ok": 1,
+            "ok": 0,
             "total": 14
           },
           {
@@ -9907,18 +9907,18 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.454615+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.617088+00:00",
         "last_status": "auth_error"
       },
       "nvidia/nemotron-3-ultra-550b-a55b:free": {
-        "uptime_7d": 0.0128,
-        "uptime_30d": 0.4477,
+        "uptime_7d": 0.0096,
+        "uptime_30d": 0.447,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
         "samples_7d": 312,
-        "samples_30d": 574,
-        "p50_latency_ms": 965,
-        "p95_latency_ms": 1435,
+        "samples_30d": 575,
+        "p50_latency_ms": 918,
+        "p95_latency_ms": 965,
         "hourly_uptime": [
           {
             "ok": 0,
@@ -9969,7 +9969,7 @@
             "total": 14
           },
           {
-            "ok": 1,
+            "ok": 0,
             "total": 14
           },
           {
@@ -10017,7 +10017,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:15.117169+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.706702+00:00",
         "last_status": "auth_error"
       },
       "cohere/north-mini-code:free": {
@@ -10131,12 +10131,12 @@
         "last_status": "ok"
       },
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-        "uptime_7d": 0.0126,
-        "uptime_30d": 0.4561,
+        "uptime_7d": 0.0125,
+        "uptime_30d": 0.4553,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 318,
-        "samples_30d": 581,
+        "samples_7d": 319,
+        "samples_30d": 582,
         "p50_latency_ms": 411,
         "p95_latency_ms": 488,
         "hourly_uptime": [
@@ -10190,7 +10190,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 2,
@@ -10237,16 +10237,16 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:15.184080+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.744335+00:00",
         "last_status": "auth_error"
       },
       "openrouter/free": {
-        "uptime_7d": 0.0093,
-        "uptime_30d": 0.4429,
+        "uptime_7d": 0.0092,
+        "uptime_30d": 0.4422,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 324,
-        "samples_30d": 587,
+        "samples_7d": 325,
+        "samples_30d": 588,
         "p50_latency_ms": 1543,
         "p95_latency_ms": 3569,
         "hourly_uptime": [
@@ -10300,7 +10300,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 2,
@@ -10347,16 +10347,16 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:15.272154+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.960087+00:00",
         "last_status": "auth_error"
       },
       "nvidia/nemotron-3.5-super-vl:free": {
         "uptime_7d": 0.0095,
-        "uptime_30d": 0.4448,
+        "uptime_30d": 0.4441,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 316,
-        "samples_30d": 580,
+        "samples_7d": 317,
+        "samples_30d": 581,
         "p50_latency_ms": 7901,
         "p95_latency_ms": 9264,
         "hourly_uptime": [
@@ -10410,7 +10410,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 0,
@@ -10457,7 +10457,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.977298+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.435523+00:00",
         "last_status": "auth_error"
       },
       "liquid/lfm-2.5-2.6b:free": {
@@ -10682,11 +10682,11 @@
       },
       "nvidia/nemotron-3.5-lightning:free": {
         "uptime_7d": 0.0127,
-        "uptime_30d": 0.4602,
+        "uptime_30d": 0.4594,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 314,
-        "samples_30d": 578,
+        "samples_7d": 315,
+        "samples_30d": 579,
         "p50_latency_ms": 630,
         "p95_latency_ms": 773,
         "hourly_uptime": [
@@ -10740,7 +10740,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 0,
@@ -10787,7 +10787,7 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.987021+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.512261+00:00",
         "last_status": "auth_error"
       },
       "thinkingmachines/inkling-small:free": {
@@ -11121,12 +11121,12 @@
         "last_status": "not_found"
       },
       "liquid/lfm-3-1.7b:free": {
-        "uptime_7d": 0.0126,
-        "uptime_30d": 0.2795,
+        "uptime_7d": 0.0125,
+        "uptime_30d": 0.279,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 318,
-        "samples_30d": 551,
+        "samples_7d": 319,
+        "samples_30d": 552,
         "p50_latency_ms": 1624,
         "p95_latency_ms": 2565,
         "hourly_uptime": [
@@ -11180,7 +11180,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 2,
@@ -11227,7 +11227,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.605376+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.921034+00:00",
         "last_status": "auth_error"
       },
       "thinkingmachines/inkling-2-small:free": {
@@ -11342,11 +11342,11 @@
       },
       "baidu/ernie-5.5-flash-preview:free": {
         "uptime_7d": 0.0127,
-        "uptime_30d": 0.3506,
+        "uptime_30d": 0.3499,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 314,
-        "samples_30d": 482,
+        "samples_7d": 315,
+        "samples_30d": 483,
         "p50_latency_ms": 1213,
         "p95_latency_ms": 1969,
         "hourly_uptime": [
@@ -11400,7 +11400,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 0,
@@ -11447,18 +11447,18 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.615244+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.912663+00:00",
         "last_status": "auth_error"
       },
       "particle-ai/particle-1:free": {
-        "uptime_7d": 0.0031,
-        "uptime_30d": 0.2234,
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.2229,
         "rate_limited_7d": 3,
         "down_reason_7d": "auth_error",
         "samples_7d": 324,
-        "samples_30d": 479,
-        "p50_latency_ms": 707,
-        "p95_latency_ms": 707,
+        "samples_30d": 480,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
         "hourly_uptime": [
           {
             "ok": 0,
@@ -11509,7 +11509,7 @@
             "total": 14
           },
           {
-            "ok": 1,
+            "ok": 0,
             "total": 14
           },
           {
@@ -11557,7 +11557,7 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.804749+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.184185+00:00",
         "last_status": "auth_error"
       },
       "apodex/apodex-1.1-mini:free": {
@@ -11781,12 +11781,12 @@
         "last_status": "auth_error"
       },
       "recursive/flint-v1.0:free": {
-        "uptime_7d": 0.0126,
-        "uptime_30d": 0.213,
+        "uptime_7d": 0.0125,
+        "uptime_30d": 0.2125,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 318,
-        "samples_30d": 399,
+        "samples_7d": 319,
+        "samples_30d": 400,
         "p50_latency_ms": 1152,
         "p95_latency_ms": 1309,
         "hourly_uptime": [
@@ -11840,7 +11840,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 2,
@@ -11887,7 +11887,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.810363+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.198479+00:00",
         "last_status": "auth_error"
       },
       "scaledown/toolcall:free": {
@@ -11895,8 +11895,8 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 35,
-        "samples_30d": 35,
+        "samples_7d": 36,
+        "samples_30d": 36,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -11950,7 +11950,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -11997,7 +11997,7 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.439358+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.628557+00:00",
         "last_status": "auth_error"
       }
     },
@@ -12337,7 +12337,7 @@
         "uptime_30d": 0.1064,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 295,
+        "samples_7d": 294,
         "samples_30d": 912,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -12392,7 +12392,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 12
           },
           {
             "ok": 0,
@@ -12553,13 +12553,13 @@
         "last_status": "bad_response"
       },
       "@cf/zai-org/glm-4.7-flash": {
-        "uptime_7d": 0.869,
-        "uptime_30d": 0.8599,
+        "uptime_7d": 0.8571,
+        "uptime_30d": 0.8575,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
         "samples_7d": 84,
-        "samples_30d": 357,
-        "p50_latency_ms": 336,
+        "samples_30d": 358,
+        "p50_latency_ms": 337,
         "p95_latency_ms": 2830,
         "hourly_uptime": [
           {
@@ -12611,7 +12611,7 @@
             "total": 0
           },
           {
-            "ok": 11,
+            "ok": 10,
             "total": 14
           },
           {
@@ -12659,7 +12659,7 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:24.130986+00:00",
+        "last_probe_ts": "2026-12-02T12:30:37.338687+00:00",
         "last_status": "timeout"
       },
       "@cf/meta-llama/llama-2-7b-chat-hf-lora": {
@@ -13107,7 +13107,7 @@
         "uptime_30d": 0.1004,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 134,
+        "samples_7d": 133,
         "samples_30d": 827,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -13162,7 +13162,7 @@
           },
           {
             "ok": 0,
-            "total": 5
+            "total": 4
           },
           {
             "ok": 0,
@@ -16297,7 +16297,7 @@
         "uptime_30d": 0.0874,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 295,
+        "samples_7d": 294,
         "samples_30d": 641,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -16352,7 +16352,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 12
           },
           {
             "ok": 0,
@@ -16625,14 +16625,14 @@
         "last_status": "bad_response"
       },
       "nvidia/nemotron-3-ultra-550b-a55b": {
-        "uptime_7d": 0.8621,
-        "uptime_30d": 0.9255,
+        "uptime_7d": 0.8506,
+        "uptime_30d": 0.9229,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
         "samples_7d": 87,
-        "samples_30d": 349,
-        "p50_latency_ms": 771,
-        "p95_latency_ms": 2484,
+        "samples_30d": 350,
+        "p50_latency_ms": 762,
+        "p95_latency_ms": 2424,
         "hourly_uptime": [
           {
             "ok": 12,
@@ -16683,7 +16683,7 @@
             "total": 0
           },
           {
-            "ok": 14,
+            "ok": 13,
             "total": 14
           },
           {
@@ -16731,8 +16731,8 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:15.124169+00:00",
-        "last_status": "ok"
+        "last_probe_ts": "2026-12-02T12:30:37.423209+00:00",
+        "last_status": "timeout"
       },
       "nvidia/nemotron-3.5-content-safety": {
         "uptime_7d": 0.0,
@@ -16850,7 +16850,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
         "samples_7d": 84,
-        "samples_30d": 346,
+        "samples_30d": 347,
         "p50_latency_ms": 241,
         "p95_latency_ms": 421,
         "hourly_uptime": [
@@ -16951,7 +16951,7 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.339409+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.556282+00:00",
         "last_status": "ok"
       },
       "meta/muse-glimmer-30b": {
@@ -24655,11 +24655,11 @@
         "last_status": "not_found"
       },
       "z-ai/glm-5.3-flash": {
-        "uptime_7d": 0.0372,
+        "uptime_7d": 0.0373,
         "uptime_30d": 0.0273,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
-        "samples_7d": 269,
+        "samples_7d": 268,
         "samples_30d": 1024,
         "p50_latency_ms": 3032,
         "p95_latency_ms": 7747,
@@ -24714,7 +24714,7 @@
           },
           {
             "ok": 1,
-            "total": 14
+            "total": 13
           },
           {
             "ok": 0,
@@ -32581,7 +32581,7 @@
         "uptime_30d": 0.0747,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 56,
+        "samples_7d": 55,
         "samples_30d": 388,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -32636,7 +32636,7 @@
           },
           {
             "ok": 0,
-            "total": 3
+            "total": 2
           },
           {
             "ok": 0,
@@ -32801,7 +32801,7 @@
         "uptime_30d": 0.0282,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 13,
+        "samples_7d": 12,
         "samples_30d": 354,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -32856,7 +32856,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 0
           },
           {
             "ok": 0,
@@ -33681,7 +33681,7 @@
         "uptime_30d": 0.0632,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 259,
+        "samples_7d": 258,
         "samples_30d": 459,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -33736,7 +33736,7 @@
           },
           {
             "ok": 0,
-            "total": 11
+            "total": 10
           },
           {
             "ok": 0,
@@ -34451,8 +34451,8 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 55,
+        "samples_7d": 42,
+        "samples_30d": 56,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -34506,7 +34506,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -34553,7 +34553,7 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.537832+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.937035+00:00",
         "last_status": "quota_exhausted"
       },
       "glm-5.3-uncensored": {
@@ -34561,8 +34561,8 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 55,
+        "samples_7d": 42,
+        "samples_30d": 56,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -34616,7 +34616,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -34663,7 +34663,7 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.909008+00:00",
+        "last_probe_ts": "2026-12-02T12:30:28.170084+00:00",
         "last_status": "quota_exhausted"
       },
       "XiaomiMiMo/MiMo-V2.6-Pro": {
@@ -34671,8 +34671,8 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
-        "samples_7d": 41,
-        "samples_30d": 53,
+        "samples_7d": 42,
+        "samples_30d": 54,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -34726,7 +34726,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 2
           },
           {
             "ok": 0,
@@ -34773,7 +34773,7 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-02T12:00:14.574416+00:00",
+        "last_probe_ts": "2026-12-02T12:30:27.931790+00:00",
         "last_status": "quota_exhausted"
       },
       "gemini-3.8-flash": {
