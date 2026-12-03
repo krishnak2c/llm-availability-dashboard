@@ -24,7 +24,7 @@
       "aa_match": "substring",
       "agentic": null,
       "coding": null,
-      "intelligence": 20.1,
+      "intelligence": 20.0,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
@@ -39,22 +39,22 @@
     {
       "provider": "NVIDIA NIM",
       "provider_id": "nvidia",
-      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "model_name": "nvidia/nemotron-3-ultra-550b-a55b",
-      "aa_slug": "nvidia-nemotron-3-ultra-550b-a55b",
-      "aa_name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
-      "aa_match": "compact",
+      "model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "model_name": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "aa_slug": "nemotron-3-5-super-vl",
+      "aa_name": "Nemotron 3.5 Super VL",
+      "aa_match": "substring",
       "agentic": null,
       "coding": null,
-      "intelligence": 11.8,
+      "intelligence": 14.0,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
       "coding_norm": null,
-      "intelligence_norm": 49.08,
+      "intelligence_norm": 62.5,
       "arena_norm": null,
       "swebench_norm": null,
-      "hermes_score": 49.08,
+      "hermes_score": 62.5,
       "data_coverage": 15.0,
       "rank": 2
     },
@@ -68,61 +68,17 @@
       "aa_match": "substring",
       "agentic": null,
       "coding": null,
-      "intelligence": 5.5,
+      "intelligence": 6.0,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
       "coding_norm": null,
-      "intelligence_norm": 10.43,
+      "intelligence_norm": 12.5,
       "arena_norm": null,
       "swebench_norm": null,
-      "hermes_score": 10.43,
+      "hermes_score": 12.5,
       "data_coverage": 15.0,
       "rank": 3
-    },
-    {
-      "provider": "Cloudflare AI",
-      "provider_id": "cloudflare",
-      "model_id": "@cf/google/gemma-4-26b-a4b-it",
-      "model_name": "@cf/google/gemma-4-26b-a4b-it",
-      "aa_slug": "gemma-4-26b-a4b",
-      "aa_name": "Gemma 4 26B A4B (Reasoning)",
-      "aa_match": "substring",
-      "agentic": null,
-      "coding": null,
-      "intelligence": 4.0,
-      "arena": null,
-      "swebench": null,
-      "agentic_norm": null,
-      "coding_norm": null,
-      "intelligence_norm": 1.23,
-      "arena_norm": null,
-      "swebench_norm": null,
-      "hermes_score": 1.23,
-      "data_coverage": 15.0,
-      "rank": 4
-    },
-    {
-      "provider": "Groq",
-      "provider_id": "groq",
-      "model_id": "openai/gpt-oss-120b",
-      "model_name": "openai/gpt-oss-120b",
-      "aa_slug": "gpt-oss-120b",
-      "aa_name": "gpt-oss-120b (High)",
-      "aa_match": "exact",
-      "agentic": null,
-      "coding": null,
-      "intelligence": 3.8,
-      "arena": null,
-      "swebench": null,
-      "agentic_norm": null,
-      "coding_norm": null,
-      "intelligence_norm": 0.0,
-      "arena_norm": null,
-      "swebench_norm": null,
-      "hermes_score": 0.0,
-      "data_coverage": 15.0,
-      "rank": 5
     },
     {
       "provider": "Groq",
@@ -144,7 +100,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 6
+      "rank": 4
     },
     {
       "provider": "Groq",
@@ -166,7 +122,29 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 7
+      "rank": 5
+    },
+    {
+      "provider": "Groq",
+      "provider_id": "groq",
+      "model_id": "openai/gpt-oss-120b",
+      "model_name": "openai/gpt-oss-120b",
+      "aa_slug": "gpt-oss-120b",
+      "aa_name": "gpt-oss-120b (High)",
+      "aa_match": "exact",
+      "agentic": null,
+      "coding": null,
+      "intelligence": 4.0,
+      "arena": null,
+      "swebench": null,
+      "agentic_norm": null,
+      "coding_norm": null,
+      "intelligence_norm": 0.0,
+      "arena_norm": null,
+      "swebench_norm": null,
+      "hermes_score": 0.0,
+      "data_coverage": 15.0,
+      "rank": 6
     },
     {
       "provider": "NVIDIA NIM",
@@ -188,7 +166,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 8
+      "rank": 7
     },
     {
       "provider": "NVIDIA NIM",
@@ -210,7 +188,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 9
+      "rank": 8
     },
     {
       "provider": "NVIDIA NIM",
@@ -232,7 +210,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 10
+      "rank": 9
     },
     {
       "provider": "Cloudflare AI",
@@ -244,7 +222,7 @@
       "aa_match": "substring",
       "agentic": null,
       "coding": null,
-      "intelligence": 3.8,
+      "intelligence": 4.0,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
@@ -254,7 +232,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 15.0,
-      "rank": 11
+      "rank": 10
     },
     {
       "provider": "Cloudflare AI",
@@ -276,7 +254,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 12
+      "rank": 11
     },
     {
       "provider": "Cloudflare AI",
@@ -298,7 +276,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 13
+      "rank": 12
     },
     {
       "provider": "Cloudflare AI",
@@ -320,7 +298,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 14
+      "rank": 13
     },
     {
       "provider": "Cloudflare AI",
@@ -342,7 +320,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 15
+      "rank": 14
     },
     {
       "provider": "Cloudflare AI",
@@ -364,7 +342,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 16
+      "rank": 15
     },
     {
       "provider": "Cloudflare AI",
@@ -386,6 +364,28 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
+      "rank": 16
+    },
+    {
+      "provider": "Cloudflare AI",
+      "provider_id": "cloudflare",
+      "model_id": "@cf/google/gemma-4-26b-a4b-it",
+      "model_name": "@cf/google/gemma-4-26b-a4b-it",
+      "aa_slug": "gemma-4-26b-a4b",
+      "aa_name": "Gemma 4 26B A4B (Reasoning)",
+      "aa_match": "substring",
+      "agentic": null,
+      "coding": null,
+      "intelligence": 4.0,
+      "arena": null,
+      "swebench": null,
+      "agentic_norm": null,
+      "coding_norm": null,
+      "intelligence_norm": 0.0,
+      "arena_norm": null,
+      "swebench_norm": null,
+      "hermes_score": 0.0,
+      "data_coverage": 15.0,
       "rank": 17
     },
     {

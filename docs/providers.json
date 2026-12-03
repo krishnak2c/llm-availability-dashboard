@@ -1,24 +1,26 @@
 {
   "order": [
-    "nvidia-nemotron3ultra550ba55b",
+    "nvidia-nemotron35supervl120ba12b",
     "nvidia-nemotron35bolte4b",
     "nvidia-nemotron3nanoomni30ba3breasoning",
     "nvidia-lagunaxs21",
-    "nvidia-nemotron35supervl120ba12b",
+    "nvidia-step5",
+    "nvidia-nemotron3ultra550ba55b",
     "llm7-codestral",
     "llm7-mistralnemoinstruct",
-    "nvidia-step5",
-    "zai-glm45flash",
     "nvidia-mistrallarge41ta52b",
+    "zai-glm45flash",
     "llm7-gptoss20b",
     "nvidia-minimaxm31flash",
-    "nvidia-nemotron35lightning30ba3b"
+    "nvidia-nemotron35lightning30ba3b",
+    "nvidia-kimik31pro",
+    "nvidia-glm53flash"
   ],
   "chain": [
     {
-      "id": "nvidia-nemotron3ultra550ba55b",
+      "id": "nvidia-nemotron35supervl120ba12b",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -40,9 +42,15 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-nemotron35supervl120ba12b",
+      "id": "nvidia-step5",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "model": "stepfun-ai/step-5-preview",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-nemotron3ultra550ba55b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -58,9 +66,9 @@
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
-      "id": "nvidia-step5",
+      "id": "nvidia-mistrallarge41ta52b",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "stepfun-ai/step-5-preview",
+      "model": "mistralai/mistral-large-4-1t-a52b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -68,12 +76,6 @@
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "model": "glm-4.5-flash",
       "apiKeyEnv": "ZAI_API_KEY"
-    },
-    {
-      "id": "nvidia-mistrallarge41ta52b",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "mistralai/mistral-large-4-1t-a52b",
-      "apiKeyEnv": "NIM_API_KEY"
     },
     {
       "id": "llm7-gptoss20b",
@@ -92,6 +94,18 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-kimik31pro",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-glm53flash",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "z-ai/glm-5.3-flash",
+      "apiKeyEnv": "NIM_API_KEY"
     }
   ],
   "modelAllowlist": [
@@ -109,6 +123,7 @@
     "minimaxai/minimax-m3.1-flash",
     "mistral-Nemo-Instruct-2407",
     "mistralai/mistral-large-4-1t-a52b",
+    "moonshotai/kimi-k3.1-pro",
     "nemotron-3-ultra-free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "nvidia/nemotron-3-ultra-550b-a55b",
@@ -119,6 +134,7 @@
     "qwen/qwen3.8-27b-free",
     "stepfun-ai/step-5-preview",
     "thinkingmachines/inkling",
-    "z-ai/glm-5.2"
+    "z-ai/glm-5.2",
+    "z-ai/glm-5.3-flash"
   ]
 }

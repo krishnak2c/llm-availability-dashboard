@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-02T15:05:49.463248+00:00",
+  "updated": "2026-12-03T17:16:54.394203+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
       "url": "https://openrouter.ai",
       "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "Recursive: Flint Latest (free)",
+          "context": 262144,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "Recursive: Flint 1.1 (free)",
+          "context": 262144,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
         {
           "id": "baidu/ernie-5.5-flash-preview:free",
           "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
@@ -20,9 +34,9 @@
           "params_b": 1.7
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "Recursive: Flint (free)",
-          "context": 262144,
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "context": 1048576,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
         },
@@ -62,6 +76,13 @@
           "params_b": 26.0
         },
         {
+          "id": "google/gemma-4-31b-it:free",
+          "name": "Google: Gemma 4 31B (free)",
+          "context": 262144,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": 31.0
+        },
+        {
           "id": "openrouter/free",
           "name": "Free Models Router",
           "context": 200000,
@@ -76,25 +97,25 @@
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "reasoning",
-            "prompt_caching"
+            "vision",
+            "reasoning"
           ],
-          "params_b": 20.0
-        },
-        {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
+          "params_b": 27.0
         },
         {
           "id": "openai/gpt-oss-120b",
@@ -111,18 +132,18 @@
           "params_b": 120.0
         },
         {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "vision",
-            "reasoning"
+            "reasoning",
+            "prompt_caching"
           ],
-          "params_b": 27.0
+          "params_b": 20.0
         }
       ],
       "error": null
@@ -255,6 +276,20 @@
           "capabilities": [
             "function_calling",
             "tool_choice"
+          ],
+          "params_b": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "thinkingmachines/inkling-2-small",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
           ],
           "params_b": null
         },
@@ -563,8 +598,15 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "claude-opus-4-6",
-          "name": "claude-opus-4-6",
+          "id": "Qwen3.8-Flash",
+          "name": "Qwen3.8-Flash",
+          "context": 976000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "claude-fable-5-2",
+          "name": "claude-fable-5-2",
           "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
@@ -577,25 +619,53 @@
           "params_b": null
         },
         {
-          "id": "deepseek-v4-flash-0731-fast",
-          "name": "deepseek-v4-flash-0731-fast",
+          "id": "flux-2-pro",
+          "name": "flux-2-pro",
+          "context": null,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemini-4-carbon",
+          "name": "gemini-4-carbon",
+          "context": null,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemini-4-hydrogen",
+          "name": "gemini-4-hydrogen",
+          "context": null,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemini-4-neon",
+          "name": "gemini-4-neon",
+          "context": null,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gpt-6.2-astra",
+          "name": "gpt-6.2-astra",
           "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
         {
-          "id": "gemini-3.8-flash",
-          "name": "gemini-3.8-flash",
-          "context": 1048576,
+          "id": "gpt-6.2-sol",
+          "name": "gpt-6.2-sol",
+          "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
         {
-          "id": "gemma-4-uncensored",
-          "name": "gemma-4-uncensored",
-          "context": 256000,
+          "id": "gpt-oss:120b",
+          "name": "gpt-oss:120b",
+          "context": 131000,
           "limits": "anonymous · 30 req/min with token",
-          "params_b": null
+          "params_b": 120.0
         },
         {
           "id": "gpt-oss:20b",
@@ -605,23 +675,9 @@
           "params_b": 20.0
         },
         {
-          "id": "mimo-v2.6-pro",
-          "name": "mimo-v2.6-pro",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "mistral-Nemo-Instruct-2407",
           "name": "mistral-Nemo-Instruct-2407",
           "context": 128000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "muse-spark-open",
-          "name": "muse-spark-open",
-          "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         }
@@ -638,6 +694,13 @@
           "context": null,
           "limits": "free Flash tier",
           "params_b": null
+        },
+        {
+          "id": "glm-5.3-flashx-legal",
+          "name": "glm-5.3-flashx-legal",
+          "context": null,
+          "limits": "free Flash tier",
+          "params_b": null
         }
       ],
       "error": null
@@ -647,65 +710,9 @@
       "url": "https://kilo.code",
       "models": [
         {
-          "id": "kilo-auto/free",
-          "name": "Auto Free",
-          "context": 256000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "context": 1024000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "liquid/lfm-3-1.7b:free",
-          "name": "LiquidAI: LFM3-1.7B (free)",
+          "id": "recursive/flint-v1.1:free",
+          "name": "Recursive: Flint 1.1 (free)",
           "context": 262144,
-          "limits": "free tier",
-          "params_b": 1.7
-        },
-        {
-          "id": "recursive/flint-v1.0:free",
-          "name": "Recursive: Flint (free)",
-          "context": 262144,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3.5-super-vl:free",
-          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3.5-lightning:free",
-          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "NVIDIA: Nemotron 3 Ultra (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": 550.0
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
-          "context": 256000,
-          "limits": "free tier",
-          "params_b": 30.0
-        },
-        {
-          "id": "openrouter/free",
-          "name": "OpenRouter Free Models Router",
-          "context": 200000,
           "limits": "free tier",
           "params_b": null
         }
@@ -717,8 +724,8 @@
       "url": "https://opencode.ai/zen",
       "models": [
         {
-          "id": "hy4-flash-free",
-          "name": "hy4-flash-free",
+          "id": "seaglass-alpha-free",
+          "name": "seaglass-alpha-free",
           "context": null,
           "limits": "free tier",
           "params_b": null

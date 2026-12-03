@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:05:49.463248+00:00",
+  "updated": "2026-12-03T17:16:54.394203+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -20,9 +20,9 @@
           "params_b": 1.7
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "Recursive: Flint (free)",
-          "context": 262144,
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "context": 1048576,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
         },
@@ -133,17 +133,6 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 4.0
-        },
-        {
-          "id": "stepfun-ai/step-5-preview",
-          "name": "stepfun-ai/step-5-preview",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice"
-          ],
-          "params_b": null
         },
         {
           "id": "z-ai/glm-5.3-flash",
@@ -352,6 +341,13 @@
       "url": "https://llm7.io",
       "models": [
         {
+          "id": "codestral-latest",
+          "name": "codestral-latest",
+          "context": 32000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
           "id": "gpt-oss:20b",
           "name": "gpt-oss:20b",
           "context": 128000,
@@ -377,76 +373,6 @@
           "name": "GLM-4.5-Flash",
           "context": null,
           "limits": "free Flash tier",
-          "params_b": null
-        }
-      ],
-      "error": null
-    },
-    "kilo": {
-      "name": "Kilo Code",
-      "url": "https://kilo.code",
-      "models": [
-        {
-          "id": "kilo-auto/free",
-          "name": "Auto Free",
-          "context": 256000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "context": 1024000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "liquid/lfm-3-1.7b:free",
-          "name": "LiquidAI: LFM3-1.7B (free)",
-          "context": 262144,
-          "limits": "free tier",
-          "params_b": 1.7
-        },
-        {
-          "id": "recursive/flint-v1.0:free",
-          "name": "Recursive: Flint (free)",
-          "context": 262144,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3.5-super-vl:free",
-          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3.5-lightning:free",
-          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "NVIDIA: Nemotron 3 Ultra (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": 550.0
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
-          "context": 256000,
-          "limits": "free tier",
-          "params_b": 30.0
-        },
-        {
-          "id": "openrouter/free",
-          "name": "OpenRouter Free Models Router",
-          "context": 200000,
-          "limits": "free tier",
           "params_b": null
         }
       ],
