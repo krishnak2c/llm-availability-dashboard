@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:16:54.394203+00:00",
+  "updated": "2026-12-04T09:39:30.119677+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -97,11 +97,18 @@
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
+          "context": 131072,
           "limits": "varies per model",
-          "params_b": 7.0
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 20.0
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -132,18 +139,11 @@
           "params_b": 120.0
         },
         {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
-          "context": 131072,
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
           "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 20.0
+          "params_b": 7.0
         }
       ],
       "error": null
@@ -476,6 +476,13 @@
           "params_b": 120.0
         },
         {
+          "id": "@cf/cloudflare/clairic-flash",
+          "name": "@cf/cloudflare/clairic-flash",
+          "context": null,
+          "limits": "10k neurons/day",
+          "params_b": null
+        },
+        {
           "id": "@cf/meta/llama-guard-3-8b",
           "name": "@cf/meta/llama-guard-3-8b",
           "context": 131072,
@@ -598,20 +605,6 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "Qwen3.8-Flash",
-          "name": "Qwen3.8-Flash",
-          "context": 976000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "claude-fable-5-2",
-          "name": "claude-fable-5-2",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "codestral-latest",
           "name": "codestral-latest",
           "context": 32000,
@@ -619,53 +612,32 @@
           "params_b": null
         },
         {
-          "id": "flux-2-pro",
-          "name": "flux-2-pro",
+          "id": "deepseek-v4.1-flash-uncensored",
+          "name": "deepseek-v4.1-flash-uncensored",
           "context": null,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
         {
-          "id": "gemini-4-carbon",
-          "name": "gemini-4-carbon",
+          "id": "glm-5-3-flash-uncensored",
+          "name": "glm-5-3-flash-uncensored",
+          "context": 1048576,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "glm-5.3-flash",
           "context": null,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
         {
-          "id": "gemini-4-hydrogen",
-          "name": "gemini-4-hydrogen",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gemini-4-neon",
-          "name": "gemini-4-neon",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-6.2-astra",
-          "name": "gpt-6.2-astra",
+          "id": "gpt-6.1-terra",
+          "name": "gpt-6.1-terra",
           "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
-        },
-        {
-          "id": "gpt-6.2-sol",
-          "name": "gpt-6.2-sol",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-oss:120b",
-          "name": "gpt-oss:120b",
-          "context": 131000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": 120.0
         },
         {
           "id": "gpt-oss:20b",
@@ -694,13 +666,6 @@
           "context": null,
           "limits": "free Flash tier",
           "params_b": null
-        },
-        {
-          "id": "glm-5.3-flashx-legal",
-          "name": "glm-5.3-flashx-legal",
-          "context": null,
-          "limits": "free Flash tier",
-          "params_b": null
         }
       ],
       "error": null
@@ -708,29 +673,13 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [
-        {
-          "id": "recursive/flint-v1.1:free",
-          "name": "Recursive: Flint 1.1 (free)",
-          "context": 262144,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [
-        {
-          "id": "seaglass-alpha-free",
-          "name": "seaglass-alpha-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "ollama": {
