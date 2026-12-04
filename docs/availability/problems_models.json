@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:39:30.119677+00:00",
+  "updated": "2026-12-04T20:47:07.224706+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -154,6 +154,20 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 4.0
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "thinkingmachines/inkling-2-small",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": null
         },
         {
           "id": "z-ai/glm-5.3-flash",
@@ -374,6 +388,13 @@
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
+        },
+        {
+          "id": "mistral-Nemo-Instruct-2407",
+          "name": "mistral-Nemo-Instruct-2407",
+          "context": 128000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         }
       ],
       "error": null
