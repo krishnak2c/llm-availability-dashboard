@@ -1,10 +1,3 @@
-{"ts": "2026-11-05T01:00:14.786730+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-4-scout-17b-16e-instruct", "status": "ok", "http": 200, "latency_ms": 1219, "err": null}
-{"ts": "2026-11-05T01:00:15.300664+00:00", "provider": "kilo", "model": "openrouter/free", "status": "ok", "http": 200, "latency_ms": 2273, "err": null}
-{"ts": "2026-11-05T01:00:22.624807+00:00", "provider": "llm7", "model": "DeepSeek-V4-Flash-0731", "status": "timeout", "http": null, "latency_ms": 10039, "err": "The read operation timed out"}
-{"ts": "2026-11-05T01:00:22.625582+00:00", "provider": "llm7", "model": "mistral-Nemo-Instruct-2407", "status": "timeout", "http": null, "latency_ms": 10039, "err": "The read operation timed out"}
-{"ts": "2026-11-05T01:00:22.642855+00:00", "provider": "nvidia", "model": "google/gemma-4-31b-it", "status": "timeout", "http": null, "latency_ms": 10062, "err": "The read operation timed out"}
-{"ts": "2026-11-05T01:00:22.909558+00:00", "provider": "nvidia", "model": "stepfun-ai/step-5-preview", "status": "ok", "http": 200, "latency_ms": 266, "err": null}
-{"ts": "2026-11-05T01:00:23.519544+00:00", "provider": "nvidia", "model": "openai/gpt-oss-20b", "status": "timeout", "http": null, "latency_ms": 10054, "err": "The read operation timed out"}
 {"ts": "2026-11-05T01:30:38.565038+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-3.2-3b-instruct", "status": "ok", "http": 200, "latency_ms": 209, "err": null}
 {"ts": "2026-11-05T01:30:38.590782+00:00", "provider": "groq", "model": "qwen/qwen3.8-27b", "status": "ok", "http": 200, "latency_ms": 231, "err": null}
 {"ts": "2026-11-05T01:30:38.700673+00:00", "provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b", "status": "ok", "http": 200, "latency_ms": 345, "err": null}
@@ -61380,3 +61373,30 @@
 {"ts": "2026-12-05T01:00:13.096654+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 268, "err": null}
 {"ts": "2026-12-05T01:00:13.281975+00:00", "provider": "llm7", "model": "mistral-Nemo-Instruct-2407", "status": "ok", "http": 200, "latency_ms": 797, "err": null}
 {"ts": "2026-12-05T01:00:14.082601+00:00", "provider": "openrouter", "model": "openrouter/free", "status": "ok", "http": 200, "latency_ms": 1081, "err": null}
+{"ts": "2026-12-05T01:30:28.766691+00:00", "provider": "zen", "model": "jev-1.13-free", "status": "rate_limited", "http": 429, "latency_ms": 249, "err": null}
+{"ts": "2026-12-05T01:30:28.789826+00:00", "provider": "groq", "model": "qwen/qwen3.8-27b", "status": "ok", "http": 200, "latency_ms": 274, "err": null}
+{"ts": "2026-12-05T01:30:28.843091+00:00", "provider": "openrouter", "model": "liquid/lfm-3-1.7b:free", "status": "rate_limited", "http": 429, "latency_ms": 327, "err": null}
+{"ts": "2026-12-05T01:30:28.923538+00:00", "provider": "nvidia", "model": "fastino/gliner2-pii", "status": "bad_response", "http": 422, "latency_ms": 407, "err": "{\"error\":{\"message\":\"invalid extraction request; check model, messages, labels and parameters\"}}"}
+{"ts": "2026-12-05T01:30:28.927650+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-bolt-e4b", "status": "ok", "http": 200, "latency_ms": 411, "err": null}
+{"ts": "2026-12-05T01:30:28.931534+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-guard-3-8b", "status": "ok", "http": 200, "latency_ms": 414, "err": null}
+{"ts": "2026-12-05T01:30:28.961110+00:00", "provider": "mistral", "model": "mistral-code-latest", "status": "ok", "http": 200, "latency_ms": 443, "err": null}
+{"ts": "2026-12-05T01:30:28.966795+00:00", "provider": "openrouter", "model": "~recursive/flint-latest:free", "status": "ok", "http": 200, "latency_ms": 452, "err": null}
+{"ts": "2026-12-05T01:30:28.998541+00:00", "provider": "llm7", "model": "gemini-3.6-flash", "status": "quota_exhausted", "http": 402, "latency_ms": 480, "err": "{\"error\":{\"message\":\"Your balance is too low for this request. Please add funds to continue: https://dash.llm7.io/#/billing\",\"type\":\"insufficient_quota\",\"param\":null,\"code\":\"insufficient_balance\"}}"}
+{"ts": "2026-12-05T01:30:29.016479+00:00", "provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b", "status": "ok", "http": 200, "latency_ms": 499, "err": null}
+{"ts": "2026-12-05T01:30:29.061101+00:00", "provider": "llm7", "model": "gemini-3.5-flash-lite", "status": "quota_exhausted", "http": 402, "latency_ms": 543, "err": "{\"error\":{\"message\":\"Your balance is too low for this request. Please add funds to continue: https://dash.llm7.io/#/billing\",\"type\":\"insufficient_quota\",\"param\":null,\"code\":\"insufficient_balance\"}}"}
+{"ts": "2026-12-05T01:30:29.085830+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "status": "ok", "http": 200, "latency_ms": 242, "err": null}
+{"ts": "2026-12-05T01:30:29.092307+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-content-safety", "status": "not_found", "http": 404, "latency_ms": 168, "err": "{\"status\":404,\"title\":\"Not Found\",\"detail\":\"Function '3e84ff75-527b-4491-8647-530406876074': Not found for account 'aQ3WS2qSpwWHOycmvw1ao1b9aMAYjns8wMBDa5_W3Cw'\"}"}
+{"ts": "2026-12-05T01:30:29.119391+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 152, "err": null}
+{"ts": "2026-12-05T01:30:29.180495+00:00", "provider": "mistral", "model": "mistral-code-fim-latest", "status": "ok", "http": 200, "latency_ms": 663, "err": null}
+{"ts": "2026-12-05T01:30:29.190887+00:00", "provider": "llm7", "model": "hy4", "status": "quota_exhausted", "http": 402, "latency_ms": 192, "err": "{\"error\":{\"message\":\"Your balance is too low for this request. Please add funds to continue: https://dash.llm7.io/#/billing\",\"type\":\"insufficient_quota\",\"param\":null,\"code\":\"insufficient_balance\"}}"}
+{"ts": "2026-12-05T01:30:29.211627+00:00", "provider": "cloudflare", "model": "@cf/qwen/qwen2.5-coder-32b-instruct", "status": "ok", "http": 200, "latency_ms": 194, "err": null}
+{"ts": "2026-12-05T01:30:29.216949+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 130, "err": null}
+{"ts": "2026-12-05T01:30:29.243544+00:00", "provider": "mistral", "model": "ministral-3b-2512", "status": "ok", "http": 200, "latency_ms": 282, "err": null}
+{"ts": "2026-12-05T01:30:29.244101+00:00", "provider": "llm7", "model": "minimax-m3.1-flash", "status": "quota_exhausted", "http": 402, "latency_ms": 182, "err": "{\"error\":{\"message\":\"Your balance is too low for this request. Please add funds to continue: https://dash.llm7.io/#/billing\",\"type\":\"insufficient_quota\",\"param\":null,\"code\":\"insufficient_balance\"}}"}
+{"ts": "2026-12-05T01:30:29.336539+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-super-vl-120b-a12b", "status": "ok", "http": 200, "latency_ms": 408, "err": null}
+{"ts": "2026-12-05T01:30:29.377958+00:00", "provider": "openrouter", "model": "openrouter/free", "status": "ok", "http": 200, "latency_ms": 258, "err": null}
+{"ts": "2026-12-05T01:30:29.544838+00:00", "provider": "zai", "model": "glm-4.5-flash", "status": "ok", "http": 200, "latency_ms": 1027, "err": null}
+{"ts": "2026-12-05T01:30:29.603269+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-4-scout-17b-16e-instruct", "status": "ok", "http": 200, "latency_ms": 391, "err": null}
+{"ts": "2026-12-05T01:30:29.720780+00:00", "provider": "nvidia", "model": "stepfun-ai/step-5-preview", "status": "ok", "http": 200, "latency_ms": 628, "err": null}
+{"ts": "2026-12-05T01:30:29.932354+00:00", "provider": "cloudflare", "model": "@cf/mistral/mistral-7b-instruct-v0.2-lora", "status": "ok", "http": 200, "latency_ms": 1000, "err": null}
+{"ts": "2026-12-05T01:30:30.268164+00:00", "provider": "llm7", "model": "mistral-Nemo-Instruct-2407", "status": "ok", "http": 200, "latency_ms": 1077, "err": null}
