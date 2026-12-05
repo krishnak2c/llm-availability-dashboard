@@ -9,8 +9,8 @@
     },
     "artificial_analysis_index_version": 5.0,
     "models_input": "docs/availability/stable_models.json",
-    "source_count": 21,
-    "ranked_count": 21,
+    "source_count": 20,
+    "ranked_count": 20,
     "normalization": "min-max within current dataset"
   },
   "ranking": [
@@ -83,23 +83,23 @@
     {
       "provider": "Groq",
       "provider_id": "groq",
-      "model_id": "openai/gpt-oss-120b",
-      "model_name": "openai/gpt-oss-120b",
-      "aa_slug": "gpt-oss-120b",
-      "aa_name": "gpt-oss-120b (High)",
+      "model_id": "openai/gpt-oss-20b",
+      "model_name": "openai/gpt-oss-20b",
+      "aa_slug": "gpt-oss-20b",
+      "aa_name": "gpt-oss-20b (High)",
       "aa_match": "exact",
       "agentic": null,
       "coding": null,
-      "intelligence": 4.0,
+      "intelligence": null,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
       "coding_norm": null,
-      "intelligence_norm": 0.0,
+      "intelligence_norm": null,
       "arena_norm": null,
       "swebench_norm": null,
       "hermes_score": 0.0,
-      "data_coverage": 15.0,
+      "data_coverage": 0.0,
       "rank": 4
     },
     {
@@ -127,23 +127,23 @@
     {
       "provider": "Groq",
       "provider_id": "groq",
-      "model_id": "openai/gpt-oss-20b",
-      "model_name": "openai/gpt-oss-20b",
-      "aa_slug": "gpt-oss-20b",
-      "aa_name": "gpt-oss-20b (High)",
+      "model_id": "openai/gpt-oss-120b",
+      "model_name": "openai/gpt-oss-120b",
+      "aa_slug": "gpt-oss-120b",
+      "aa_name": "gpt-oss-120b (High)",
       "aa_match": "exact",
       "agentic": null,
       "coding": null,
-      "intelligence": null,
+      "intelligence": 4.0,
       "arena": null,
       "swebench": null,
       "agentic_norm": null,
       "coding_norm": null,
-      "intelligence_norm": null,
+      "intelligence_norm": 0.0,
       "arena_norm": null,
       "swebench_norm": null,
       "hermes_score": 0.0,
-      "data_coverage": 0.0,
+      "data_coverage": 15.0,
       "rank": 6
     },
     {
@@ -391,28 +391,6 @@
     {
       "provider": "Cloudflare AI",
       "provider_id": "cloudflare",
-      "model_id": "@cf/google/gemma-4-26b-a4b-it",
-      "model_name": "@cf/google/gemma-4-26b-a4b-it",
-      "aa_slug": "gemma-4-26b-a4b",
-      "aa_name": "Gemma 4 26B A4B (Reasoning)",
-      "aa_match": "substring",
-      "agentic": null,
-      "coding": null,
-      "intelligence": 4.0,
-      "arena": null,
-      "swebench": null,
-      "agentic_norm": null,
-      "coding_norm": null,
-      "intelligence_norm": 0.0,
-      "arena_norm": null,
-      "swebench_norm": null,
-      "hermes_score": 0.0,
-      "data_coverage": 15.0,
-      "rank": 18
-    },
-    {
-      "provider": "Cloudflare AI",
-      "provider_id": "cloudflare",
       "model_id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
       "model_name": "@cf/mistralai/mistral-small-3.1-24b-instruct",
       "aa_slug": null,
@@ -430,7 +408,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 19
+      "rank": 18
     },
     {
       "provider": "Cloudflare AI",
@@ -452,7 +430,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 20
+      "rank": 19
     },
     {
       "provider": "Cloudflare AI",
@@ -474,7 +452,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 0.0,
-      "rank": 21
+      "rank": 20
     }
   ]
 }

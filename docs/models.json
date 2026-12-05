@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:53:52.104223+00:00",
+  "updated": "2026-12-05T11:53:05.518881+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -118,6 +118,20 @@
           "params_b": 20.0
         },
         {
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": 27.0
+        },
+        {
           "id": "allam-2-7b",
           "name": "allam-2-7b",
           "context": 4096,
@@ -137,20 +151,6 @@
             "prompt_caching"
           ],
           "params_b": 120.0
-        },
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": 27.0
         }
       ],
       "error": null
@@ -577,6 +577,13 @@
           "params_b": 27.0
         },
         {
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+          "context": null,
+          "limits": "10k neurons/day",
+          "params_b": null
+        },
+        {
           "id": "@cf/openai/gpt-oss-20b",
           "name": "@cf/openai/gpt-oss-20b",
           "context": 128000,
@@ -605,23 +612,9 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "codestral-latest",
-          "name": "codestral-latest",
-          "context": 32000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "ergo",
-          "name": "ergo",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "glm-5.4",
-          "name": "glm-5.4",
-          "context": 1000000,
+          "id": "codex/gpt-6-astra",
+          "name": "codex/gpt-6-astra",
+          "context": 272000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
@@ -665,22 +658,7 @@
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [
-        {
-          "id": "subq-savant-1.4-free",
-          "name": "subq-savant-1.4-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "tinsel-alpha-free",
-          "name": "tinsel-alpha-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "ollama": {
