@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:47:07.224706+00:00",
+  "updated": "2026-12-05T02:53:52.104223+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -350,6 +350,17 @@
             "reasoning"
           ],
           "params_b": null
+        },
+        {
+          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "name": "@cf/google/gemma-4-26b-a4b-it",
+          "context": 256000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling",
+            "reasoning"
+          ],
+          "params_b": 26.0
         },
         {
           "id": "@cf/qwen/qwen3.8-27b",
