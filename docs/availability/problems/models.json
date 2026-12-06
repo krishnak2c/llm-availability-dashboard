@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:49:42.120747+00:00",
+  "updated": "2026-12-06T20:28:04.479070+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -104,6 +104,20 @@
       "url": "https://console.groq.com",
       "models": [
         {
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 120.0
+        },
+        {
           "id": "qwen/qwen3.8-27b",
           "name": "qwen/qwen3.8-27b",
           "context": 131072,
@@ -123,20 +137,6 @@
           "context": 4096,
           "limits": "varies per model",
           "params_b": 7.0
-        },
-        {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 120.0
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -463,22 +463,6 @@
             "response_schema"
           ],
           "params_b": null
-        },
-        {
-          "id": "voxtral-small-transcribe-3-0",
-          "name": "Voxtral Small Transcribe 3.0",
-          "context": null,
-          "limits": "1 req/s · 1B tok/month",
-          "mode": "audio_transcription",
-          "params_b": null
-        },
-        {
-          "id": "voxtral-mini-tts-3",
-          "name": "Voxtral Mini TTS 3.0",
-          "context": null,
-          "limits": "1 req/s · 1B tok/month",
-          "mode": "audio_speech",
-          "params_b": null
         }
       ],
       "error": null
@@ -628,95 +612,11 @@
           "params_b": 31.0
         },
         {
-          "id": "gpt-5.6-sol",
-          "name": "gpt-5.6-sol",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-5.6-terra",
-          "name": "gpt-5.6-terra",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-6-astra",
-          "name": "gpt-6-astra",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-6-luna",
-          "name": "gpt-6-luna",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-6-sol",
-          "name": "gpt-6-sol",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gpt-6.1-sol",
-          "name": "gpt-6.1-sol",
-          "context": 1000000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "gpt-oss:20b",
           "name": "gpt-oss:20b",
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
-        },
-        {
-          "id": "grok-4.7",
-          "name": "grok-4.7",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "jev-latest",
-          "name": "jev-latest",
-          "context": 64000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "kimi-k2.6",
-          "name": "kimi-k2.6",
-          "context": 262000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "kimi-k2.7-code",
-          "name": "kimi-k2.7-code",
-          "context": 256000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "llama-4-maverick",
-          "name": "llama-4-maverick",
-          "context": 1048576,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "minimax-m3",
-          "name": "minimax-m3",
-          "context": 512000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
         },
         {
           "id": "mistral-Nemo-Instruct-2407",

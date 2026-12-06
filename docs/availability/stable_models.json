@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:49:42.120747+00:00",
+  "updated": "2026-12-06T20:28:04.479070+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -20,6 +20,20 @@
       "url": "https://console.groq.com",
       "models": [
         {
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 120.0
+        },
+        {
           "id": "qwen/qwen3.8-27b",
           "name": "qwen/qwen3.8-27b",
           "context": 131072,
@@ -39,20 +53,6 @@
           "context": 4096,
           "limits": "varies per model",
           "params_b": 7.0
-        },
-        {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 120.0
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -118,17 +118,6 @@
           "name": "poolside/laguna-xs-2.1",
           "context": null,
           "limits": "40 req/min",
-          "params_b": null
-        },
-        {
-          "id": "stepfun-ai/step-5-preview",
-          "name": "stepfun-ai/step-5-preview",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice"
-          ],
           "params_b": null
         }
       ],
@@ -245,6 +234,13 @@
           "context": 256000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 31.0
+        },
+        {
+          "id": "mistral-Nemo-Instruct-2407",
+          "name": "mistral-Nemo-Instruct-2407",
+          "context": 128000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         }
       ],
       "error": null
