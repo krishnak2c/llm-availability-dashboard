@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:31:46.453921+00:00",
+  "updated": "2026-12-07T13:17:03.048775+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -23,13 +23,6 @@
           "id": "recursive/flint-v1.1:free",
           "name": "Recursive: Flint 1.1 (free)",
           "context": 262144,
-          "limits": "20 req/min · 50 req/day",
-          "params_b": null
-        },
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-          "context": 1024000,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
         },
@@ -164,15 +157,7 @@
     "sambanova": {
       "name": "SambaNova",
       "url": "https://cloud.sambanova.ai",
-      "models": [
-        {
-          "id": "GLM-5.3",
-          "name": "GLM-5.3",
-          "context": 1048576,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "nvidia": {
@@ -613,13 +598,6 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "claude-haiku-4-5",
-          "name": "claude-haiku-4-5",
-          "context": 200000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
@@ -627,18 +605,25 @@
           "params_b": 31.0
         },
         {
-          "id": "gpt-5.6-luna",
-          "name": "gpt-5.6-luna",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "gpt-oss:20b",
           "name": "gpt-oss:20b",
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "kimi-k3.1-pro",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "name": "mimo-v2.6-flash",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         },
         {
           "id": "mistral-Nemo-Instruct-2407",
@@ -673,22 +658,7 @@
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [
-        {
-          "id": "iceman-free",
-          "name": "iceman-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "flint-40b-free",
-          "name": "flint-40b-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": 40.0
-        }
-      ],
+      "models": [],
       "error": null
     },
     "ollama": {

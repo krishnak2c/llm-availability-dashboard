@@ -9,8 +9,8 @@
     },
     "artificial_analysis_index_version": 5.0,
     "models_input": "docs/availability/stable_models.json",
-    "source_count": 23,
-    "ranked_count": 23,
+    "source_count": 22,
+    "ranked_count": 22,
     "normalization": "min-max within current dataset"
   },
   "ranking": [
@@ -127,6 +127,28 @@
     {
       "provider": "Groq",
       "provider_id": "groq",
+      "model_id": "openai/gpt-oss-20b",
+      "model_name": "openai/gpt-oss-20b",
+      "aa_slug": "gpt-oss-20b",
+      "aa_name": "gpt-oss-20b (High)",
+      "aa_match": "exact",
+      "agentic": null,
+      "coding": null,
+      "intelligence": null,
+      "arena": null,
+      "swebench": null,
+      "agentic_norm": null,
+      "coding_norm": null,
+      "intelligence_norm": null,
+      "arena_norm": null,
+      "swebench_norm": null,
+      "hermes_score": 0.0,
+      "data_coverage": 0.0,
+      "rank": 6
+    },
+    {
+      "provider": "Groq",
+      "provider_id": "groq",
       "model_id": "openai/gpt-oss-120b",
       "model_name": "openai/gpt-oss-120b",
       "aa_slug": "gpt-oss-120b",
@@ -144,7 +166,7 @@
       "swebench_norm": null,
       "hermes_score": 0.0,
       "data_coverage": 15.0,
-      "rank": 6
+      "rank": 7
     },
     {
       "provider": "Groq",
@@ -154,28 +176,6 @@
       "aa_slug": null,
       "aa_name": null,
       "aa_match": "missing",
-      "agentic": null,
-      "coding": null,
-      "intelligence": null,
-      "arena": null,
-      "swebench": null,
-      "agentic_norm": null,
-      "coding_norm": null,
-      "intelligence_norm": null,
-      "arena_norm": null,
-      "swebench_norm": null,
-      "hermes_score": 0.0,
-      "data_coverage": 0.0,
-      "rank": 7
-    },
-    {
-      "provider": "Groq",
-      "provider_id": "groq",
-      "model_id": "openai/gpt-oss-20b",
-      "model_name": "openai/gpt-oss-20b",
-      "aa_slug": "gpt-oss-20b",
-      "aa_name": "gpt-oss-20b (High)",
-      "aa_match": "exact",
       "agentic": null,
       "coding": null,
       "intelligence": null,
@@ -497,28 +497,6 @@
       "hermes_score": 0.0,
       "data_coverage": 15.0,
       "rank": 22
-    },
-    {
-      "provider": "LLM7",
-      "provider_id": "llm7",
-      "model_id": "mistral-Nemo-Instruct-2407",
-      "model_name": "mistral-Nemo-Instruct-2407",
-      "aa_slug": null,
-      "aa_name": null,
-      "aa_match": "missing",
-      "agentic": null,
-      "coding": null,
-      "intelligence": null,
-      "arena": null,
-      "swebench": null,
-      "agentic_norm": null,
-      "coding_norm": null,
-      "intelligence_norm": null,
-      "arena_norm": null,
-      "swebench_norm": null,
-      "hermes_score": 0.0,
-      "data_coverage": 0.0,
-      "rank": 23
     }
   ]
 }
