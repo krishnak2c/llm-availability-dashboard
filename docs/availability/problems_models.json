@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:17:03.048775+00:00",
+  "updated": "2026-12-08T04:22:03.526283+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -183,163 +183,6 @@
       ],
       "error": null
     },
-    "mistral": {
-      "name": "Mistral",
-      "url": "https://console.mistral.ai",
-      "models": [
-        {
-          "id": "codestral-2508",
-          "name": "codestral-2508",
-          "context": 128000,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "codestral-latest",
-          "name": "codestral-2508",
-          "context": 128000,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "mistral-code-latest",
-          "name": "codestral-2508",
-          "context": 128000,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "mistral-code-fim-latest",
-          "name": "codestral-2508",
-          "context": 128000,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "ministral-14b-2512",
-          "name": "ministral-14b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 14.0
-        },
-        {
-          "id": "ministral-14b-latest",
-          "name": "ministral-14b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 14.0
-        },
-        {
-          "id": "ministral-3b-2512",
-          "name": "ministral-3b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 3.0
-        },
-        {
-          "id": "ministral-3b-latest",
-          "name": "ministral-3b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 3.0
-        },
-        {
-          "id": "ministral-8b-2512",
-          "name": "ministral-8b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 8.0
-        },
-        {
-          "id": "ministral-8b-latest",
-          "name": "ministral-8b-2512",
-          "context": 262144,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision"
-          ],
-          "params_b": 8.0
-        },
-        {
-          "id": "voxtral-small-2507",
-          "name": "Voxtral Small Transcribe",
-          "context": 32768,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "voxtral-small-latest",
-          "name": "Voxtral Small Transcribe",
-          "context": 32768,
-          "limits": "1 req/s · 1B tok/month",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        }
-      ],
-      "error": null
-    },
     "cloudflare": {
       "name": "Cloudflare AI",
       "url": "https://developers.cloudflare.com/workers-ai/",
@@ -396,13 +239,6 @@
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
-        },
-        {
-          "id": "mistral-Nemo-Instruct-2407",
-          "name": "mistral-Nemo-Instruct-2407",
-          "context": 128000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
         }
       ],
       "error": null
