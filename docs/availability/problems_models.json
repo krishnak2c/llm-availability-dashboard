@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:40:45.781614+00:00",
+  "updated": "2026-12-09T20:52:00.549419+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -178,24 +178,6 @@
           "name": "z-ai/glm-5.3-flash",
           "context": null,
           "limits": "40 req/min",
-          "params_b": null
-        }
-      ],
-      "error": null
-    },
-    "cloudflare": {
-      "name": "Cloudflare AI",
-      "url": "https://developers.cloudflare.com/workers-ai/",
-      "models": [
-        {
-          "id": "@cf/zai-org/glm-4.7-flash",
-          "name": "@cf/zai-org/glm-4.7-flash",
-          "context": 131072,
-          "limits": "10k neurons/day",
-          "capabilities": [
-            "function_calling",
-            "reasoning"
-          ],
           "params_b": null
         }
       ],
