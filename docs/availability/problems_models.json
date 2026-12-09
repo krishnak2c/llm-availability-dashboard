@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-08T18:17:55.104136+00:00",
+  "updated": "2026-12-09T05:40:45.781614+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
       "url": "https://openrouter.ai",
       "models": [
+        {
+          "id": "meta/muse-ember-1.1:free",
+          "name": "Meta: Muse Ember 1.1 (free)",
+          "context": 1048576,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
         {
           "id": "~recursive/flint-latest:free",
           "name": "Recursive: Flint Latest (free)",
@@ -135,13 +142,6 @@
           "params_b": 8.0
         },
         {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b",
-          "name": "nvidia/nemotron-3-ultra-550b-a55b",
-          "context": null,
-          "limits": "40 req/min",
-          "params_b": 550.0
-        },
-        {
           "id": "nvidia/riva-translate-4b-instruct-v2",
           "name": "nvidia/riva-translate-4b-instruct-v2",
           "context": null,
@@ -197,16 +197,6 @@
             "reasoning"
           ],
           "params_b": null
-        },
-        {
-          "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
-          "name": "@cf/meta/llama-4-scout-17b-16e-instruct",
-          "context": 131000,
-          "limits": "10k neurons/day",
-          "capabilities": [
-            "function_calling"
-          ],
-          "params_b": 17.0
         }
       ],
       "error": null

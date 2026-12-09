@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:17:55.104136+00:00",
+  "updated": "2026-12-09T05:40:45.781614+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -125,13 +125,6 @@
           "params_b": 120.0
         },
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
-        },
-        {
           "id": "qwen/qwen3.8-27b",
           "name": "qwen/qwen3.8-27b",
           "context": 131072,
@@ -144,6 +137,13 @@
             "reasoning"
           ],
           "params_b": 27.0
+        },
+        {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
         }
       ],
       "error": null
@@ -465,18 +465,6 @@
       "url": "https://developers.cloudflare.com/workers-ai/",
       "models": [
         {
-          "id": "@cf/thinkingmachines/inkling-2-small",
-          "name": "@cf/thinkingmachines/inkling-2-small",
-          "context": 1048576,
-          "limits": "10k neurons/day",
-          "capabilities": [
-            "function_calling",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": null
-        },
-        {
           "id": "@cf/openai/gpt-oss-120b",
           "name": "@cf/openai/gpt-oss-120b",
           "context": 128000,
@@ -500,13 +488,6 @@
           "context": 15000,
           "limits": "10k neurons/day",
           "params_b": 7.0
-        },
-        {
-          "id": "@cf/zai-org/glm-5.3",
-          "name": "@cf/zai-org/glm-5.3",
-          "context": null,
-          "limits": "10k neurons/day",
-          "params_b": null
         },
         {
           "id": "@cf/zai-org/glm-4.7-flash",
@@ -617,20 +598,6 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "deepseek-v4.1-flash",
-          "name": "deepseek-v4.1-flash",
-          "context": 1048576,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "gemma-3-27b",
-          "name": "gemma-3-27b",
-          "context": 262144,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": 27.0
-        },
-        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
@@ -643,13 +610,6 @@
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
-        },
-        {
-          "id": "kimi-k3",
-          "name": "kimi-k3",
-          "context": 512000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
         },
         {
           "id": "mistral-Nemo-Instruct-2407",
@@ -678,29 +638,13 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [
-        {
-          "id": "meta/muse-ember-1.1:free",
-          "name": "Meta: Muse Ember 1.1 (free)",
-          "context": 1048576,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [
-        {
-          "id": "muse-ember-1.1-free",
-          "name": "muse-ember-1.1-free",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "ollama": {
