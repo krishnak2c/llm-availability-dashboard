@@ -1,44 +1,3 @@
-{"ts": "2026-11-09T11:00:30.129599+00:00", "provider": "nvidia", "model": "nvidia/ising-calibration-1.5-31b", "status": "timeout", "http": null, "latency_ms": 10085, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:00:30.454521+00:00", "provider": "nvidia", "model": "openai/gpt-oss-20b", "status": "timeout", "http": null, "latency_ms": 10018, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:00:40.150078+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10020, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:30:20.857967+00:00", "provider": "cloudflare", "model": "@cf/zai-org/glm-5.3", "status": "auth_error", "http": 403, "latency_ms": 231, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/zai-org/glm-5.3 is not available on the Workers Free plan: Model @cf/zai-org/glm-5.3 is not available on the Workers Free plan. Upgrade to access this model: "}
-{"ts": "2026-11-09T11:30:20.861977+00:00", "provider": "cloudflare", "model": "@cf/moonshotai/kimi-k2.7-code", "status": "auth_error", "http": 403, "latency_ms": 236, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/moonshotai/kimi-k2.7-code is not available on the Workers Free plan: Model @cf/moonshotai/kimi-k2.7-code is not available on the Workers Free plan. Upgrade to"}
-{"ts": "2026-11-09T11:30:20.905799+00:00", "provider": "groq", "model": "allam-2-7b", "status": "ok", "http": 200, "latency_ms": 285, "err": null}
-{"ts": "2026-11-09T11:30:20.930731+00:00", "provider": "cloudflare", "model": "@cf/zai-org/glm-5.3-flash", "status": "auth_error", "http": 403, "latency_ms": 72, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/zai-org/glm-5.3-flash is not available on the Workers Free plan: Model @cf/zai-org/glm-5.3-flash is not available on the Workers Free plan. Upgrade to access "}
-{"ts": "2026-11-09T11:30:20.949092+00:00", "provider": "ollama", "model": "gpt-oss:120b", "status": "ok", "http": 200, "latency_ms": 321, "err": null}
-{"ts": "2026-11-09T11:30:20.983311+00:00", "provider": "mistral", "model": "ministral-14b-2512", "status": "ok", "http": 200, "latency_ms": 360, "err": null}
-{"ts": "2026-11-09T11:30:20.992729+00:00", "provider": "cloudflare", "model": "@cf/moonshotai/kimi-k2.6", "status": "auth_error", "http": 403, "latency_ms": 61, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/moonshotai/kimi-k2.6 is not available on the Workers Free plan: Model @cf/moonshotai/kimi-k2.6 is not available on the Workers Free plan. Upgrade to access th"}
-{"ts": "2026-11-09T11:30:21.039385+00:00", "provider": "mistral", "model": "codestral-2508", "status": "ok", "http": 200, "latency_ms": 417, "err": null}
-{"ts": "2026-11-09T11:30:21.066672+00:00", "provider": "ollama", "model": "gpt-oss:20b", "status": "ok", "http": 200, "latency_ms": 438, "err": null}
-{"ts": "2026-11-09T11:30:21.101269+00:00", "provider": "kilo", "model": "nvidia/nemotron-3.5-lightning:free", "status": "ok", "http": 200, "latency_ms": 470, "err": null}
-{"ts": "2026-11-09T11:30:21.127862+00:00", "provider": "openrouter", "model": "xingchen-agi/xing4.0-29b-a4b:free", "status": "ok", "http": 200, "latency_ms": 508, "err": null}
-{"ts": "2026-11-09T11:30:21.166359+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-lightning:free", "status": "rate_limited", "http": 429, "latency_ms": 38, "err": null}
-{"ts": "2026-11-09T11:30:21.200639+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 34, "err": null}
-{"ts": "2026-11-09T11:30:21.242317+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 41, "err": null}
-{"ts": "2026-11-09T11:30:21.317701+00:00", "provider": "mistral", "model": "ministral-3b-latest", "status": "ok", "http": 200, "latency_ms": 334, "err": null}
-{"ts": "2026-11-09T11:30:21.379211+00:00", "provider": "mistral", "model": "ministral-8b-2512", "status": "ok", "http": 200, "latency_ms": 339, "err": null}
-{"ts": "2026-11-09T11:30:21.494227+00:00", "provider": "openrouter", "model": "stealth/crouton-alpha", "status": "ok", "http": 200, "latency_ms": 875, "err": null}
-{"ts": "2026-11-09T11:30:21.575699+00:00", "provider": "cloudflare", "model": "@cf/ibm-granite/granite-4.0-h-micro", "status": "ok", "http": 200, "latency_ms": 582, "err": null}
-{"ts": "2026-11-09T11:30:21.624958+00:00", "provider": "mistral", "model": "ministral-8b-latest", "status": "ok", "http": 200, "latency_ms": 307, "err": null}
-{"ts": "2026-11-09T11:30:21.650920+00:00", "provider": "cloudflare", "model": "@cf/deepseek-ai/deepseek-v4-flash-0731", "status": "auth_error", "http": 403, "latency_ms": 75, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/deepseek-ai/deepseek-v4-flash-0731 is not available on the Workers Free plan: Model @cf/deepseek-ai/deepseek-v4-flash-0731 is not available on the Workers Fre"}
-{"ts": "2026-11-09T11:30:21.700525+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-3.2-1b-instruct", "status": "ok", "http": 200, "latency_ms": 838, "err": null}
-{"ts": "2026-11-09T11:30:21.703921+00:00", "provider": "mistral", "model": "voxtral-small-latest", "status": "ok", "http": 200, "latency_ms": 324, "err": null}
-{"ts": "2026-11-09T11:30:21.726407+00:00", "provider": "llm7", "model": "gpt-oss:20b", "status": "ok", "http": 200, "latency_ms": 1097, "err": null}
-{"ts": "2026-11-09T11:30:21.751400+00:00", "provider": "cloudflare", "model": "@cf/zai-org/glm-5.2", "status": "auth_error", "http": 403, "latency_ms": 100, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/zai-org/glm-5.2 is not available on the Workers Free plan: Model @cf/zai-org/glm-5.2 is not available on the Workers Free plan. Upgrade to access this model: "}
-{"ts": "2026-11-09T11:30:21.816953+00:00", "provider": "ollama", "model": "beam", "status": "ok", "http": 200, "latency_ms": 867, "err": null}
-{"ts": "2026-11-09T11:30:21.902085+00:00", "provider": "cloudflare", "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it", "status": "ok", "http": 200, "latency_ms": 201, "err": null}
-{"ts": "2026-11-09T11:30:21.922868+00:00", "provider": "cloudflare", "model": "@cf/qwen/qwen3-30b-a3b-fp8", "status": "ok", "http": 200, "latency_ms": 171, "err": null}
-{"ts": "2026-11-09T11:30:21.974230+00:00", "provider": "cloudflare", "model": "@cf/deepseek-ai/deepseek-v4-pro-0813", "status": "auth_error", "http": 403, "latency_ms": 72, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/deepseek-ai/deepseek-v4-pro-0813 is not available on the Workers Free plan: Model @cf/deepseek-ai/deepseek-v4-pro-0813 is not available on the Workers Free pl"}
-{"ts": "2026-11-09T11:30:22.044776+00:00", "provider": "cloudflare", "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017", "status": "auth_error", "http": 403, "latency_ms": 70, "err": "{\"errors\":[{\"message\":\"AiError: Model @cf/deepseek-ai/deepseek-v4.1-flash-1017 is not available on the Workers Free plan: Model @cf/deepseek-ai/deepseek-v4.1-flash-1017 is not available on the Workers"}
-{"ts": "2026-11-09T11:30:22.178187+00:00", "provider": "cloudflare", "model": "@cf/openai/gpt-oss-20b", "status": "ok", "http": 200, "latency_ms": 133, "err": null}
-{"ts": "2026-11-09T11:30:22.420510+00:00", "provider": "cloudflare", "model": "@cf/qwen/qwen3.8-27b", "status": "ok", "http": 200, "latency_ms": 497, "err": null}
-{"ts": "2026-11-09T11:30:30.660554+00:00", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4.1-flash", "status": "timeout", "http": null, "latency_ms": 10039, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:30:30.662559+00:00", "provider": "nvidia", "model": "google/gemma-4-31b-it", "status": "timeout", "http": null, "latency_ms": 10041, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:30:30.829579+00:00", "provider": "nvidia", "model": "meta/llama-guard-4-12b", "status": "ok", "http": 200, "latency_ms": 168, "err": null}
-{"ts": "2026-11-09T11:30:31.058548+00:00", "provider": "nvidia", "model": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3", "status": "ok", "http": 200, "latency_ms": 228, "err": null}
-{"ts": "2026-11-09T11:30:40.684227+00:00", "provider": "nvidia", "model": "nvidia/ising-calibration-1.5-31b", "status": "timeout", "http": null, "latency_ms": 10021, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:30:41.137762+00:00", "provider": "nvidia", "model": "openai/gpt-oss-20b", "status": "timeout", "http": null, "latency_ms": 10079, "err": "The read operation timed out"}
-{"ts": "2026-11-09T11:30:50.706390+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10022, "err": "The read operation timed out"}
 {"ts": "2026-11-09T12:00:11.757228+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 132, "err": null}
 {"ts": "2026-11-09T12:00:11.762839+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "status": "rate_limited", "http": 429, "latency_ms": 138, "err": null}
 {"ts": "2026-11-09T12:00:11.809542+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 52, "err": null}
@@ -58218,3 +58177,25 @@
 {"ts": "2026-12-09T11:00:12.798170+00:00", "provider": "openrouter", "model": "meta/muse-ember-1.1:free", "status": "ok", "http": 200, "latency_ms": 2156, "err": null}
 {"ts": "2026-12-09T11:00:20.708588+00:00", "provider": "nvidia", "model": "moonshotai/kimi-k3.1-pro", "status": "timeout", "http": null, "latency_ms": 10064, "err": "The read operation timed out"}
 {"ts": "2026-12-09T11:00:21.961126+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10067, "err": "The read operation timed out"}
+{"ts": "2026-12-09T11:30:49.014725+00:00", "provider": "openrouter", "model": "recursive/flint-v1.1:free", "status": "rate_limited", "http": 429, "latency_ms": 137, "err": null}
+{"ts": "2026-12-09T11:30:49.076278+00:00", "provider": "openrouter", "model": "particle-ai/particle-1:free", "status": "rate_limited", "http": 429, "latency_ms": 61, "err": null}
+{"ts": "2026-12-09T11:30:49.096289+00:00", "provider": "cloudflare", "model": "@cf/aisingapore/gemma-sea-lion-v4-27b-it", "status": "ok", "http": 200, "latency_ms": 216, "err": null}
+{"ts": "2026-12-09T11:30:49.127218+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-lightning:free", "status": "rate_limited", "http": 429, "latency_ms": 50, "err": null}
+{"ts": "2026-12-09T11:30:49.169570+00:00", "provider": "groq", "model": "allam-2-7b", "status": "ok", "http": 200, "latency_ms": 291, "err": null}
+{"ts": "2026-12-09T11:30:49.170089+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 42, "err": null}
+{"ts": "2026-12-09T11:30:49.217979+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 47, "err": null}
+{"ts": "2026-12-09T11:30:49.225684+00:00", "provider": "mistral", "model": "codestral-2508", "status": "ok", "http": 200, "latency_ms": 346, "err": null}
+{"ts": "2026-12-09T11:30:49.326668+00:00", "provider": "llm7", "model": "gpt-oss:20b", "status": "rate_limited", "http": 429, "latency_ms": 444, "err": null}
+{"ts": "2026-12-09T11:30:49.381833+00:00", "provider": "mistral", "model": "ministral-14b-2512", "status": "ok", "http": 200, "latency_ms": 500, "err": null}
+{"ts": "2026-12-09T11:30:49.426993+00:00", "provider": "openrouter", "model": "meta/muse-ember-1.1:free", "status": "ok", "http": 200, "latency_ms": 550, "err": null}
+{"ts": "2026-12-09T11:30:49.526991+00:00", "provider": "cloudflare", "model": "@cf/qwen/qwen3.8-27b", "status": "ok", "http": 200, "latency_ms": 430, "err": null}
+{"ts": "2026-12-09T11:30:49.543200+00:00", "provider": "mistral", "model": "ministral-3b-latest", "status": "ok", "http": 200, "latency_ms": 317, "err": null}
+{"ts": "2026-12-09T11:30:49.704295+00:00", "provider": "mistral", "model": "ministral-8b-2512", "status": "ok", "http": 200, "latency_ms": 322, "err": null}
+{"ts": "2026-12-09T11:30:49.705646+00:00", "provider": "cloudflare", "model": "@cf/ibm-granite/granite-4.0-h-micro", "status": "ok", "http": 200, "latency_ms": 826, "err": null}
+{"ts": "2026-12-09T11:30:49.877245+00:00", "provider": "cloudflare", "model": "@cf/openai/gpt-oss-20b", "status": "ok", "http": 200, "latency_ms": 350, "err": null}
+{"ts": "2026-12-09T11:30:49.885318+00:00", "provider": "mistral", "model": "ministral-8b-latest", "status": "ok", "http": 200, "latency_ms": 341, "err": null}
+{"ts": "2026-12-09T11:30:50.069563+00:00", "provider": "mistral", "model": "voxtral-small-latest", "status": "ok", "http": 200, "latency_ms": 365, "err": null}
+{"ts": "2026-12-09T11:30:58.960168+00:00", "provider": "nvidia", "model": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3", "status": "timeout", "http": null, "latency_ms": 10081, "err": "The read operation timed out"}
+{"ts": "2026-12-09T11:30:58.970953+00:00", "provider": "nvidia", "model": "moonshotai/kimi-k3.1-pro", "status": "timeout", "http": null, "latency_ms": 10092, "err": "The read operation timed out"}
+{"ts": "2026-12-09T11:30:59.659744+00:00", "provider": "nvidia", "model": "thinkingmachines/inkling-2-small", "status": "ok", "http": 200, "latency_ms": 699, "err": null}
+{"ts": "2026-12-09T11:31:09.035208+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10064, "err": "The read operation timed out"}
