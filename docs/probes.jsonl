@@ -1,45 +1,3 @@
-{"ts": "2026-11-10T16:00:22.484481+00:00", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4.1-flash", "status": "timeout", "http": null, "latency_ms": 10051, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:00:22.484948+00:00", "provider": "nvidia", "model": "google/gemma-4-31b-it", "status": "timeout", "http": null, "latency_ms": 10051, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:00:22.954504+00:00", "provider": "nvidia", "model": "meta/muse-glimmer-30b", "status": "ok", "http": 200, "latency_ms": 469, "err": null}
-{"ts": "2026-11-10T16:00:24.087633+00:00", "provider": "nvidia", "model": "meta/llama-3.2-90b-vision-instruct", "status": "ok", "http": 200, "latency_ms": 1602, "err": null}
-{"ts": "2026-11-10T16:00:25.213498+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3-ultra-550b-a55b", "status": "ok", "http": 200, "latency_ms": 1125, "err": null}
-{"ts": "2026-11-10T16:00:25.309268+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "status": "ok", "http": 200, "latency_ms": 95, "err": null}
-{"ts": "2026-11-10T16:00:32.976854+00:00", "provider": "nvidia", "model": "nvidia/ising-calibration-1.5-31b", "status": "timeout", "http": null, "latency_ms": 10022, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:00:35.349725+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10040, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:30:22.849915+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free", "status": "rate_limited", "http": 429, "latency_ms": 133, "err": null}
-{"ts": "2026-11-10T16:30:22.873073+00:00", "provider": "ollama", "model": "gpt-oss:120b", "status": "quota_exhausted", "http": 402, "latency_ms": 151, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 9e074e83-93a9-4495-9b84-a0db78b5357a)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:22.875898+00:00", "provider": "ollama", "model": "nemotron-3-super", "status": "quota_exhausted", "http": 402, "latency_ms": 154, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: d35a6d4d-47b8-4093-be4a-573daaa97656)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:22.933341+00:00", "provider": "openrouter", "model": "liquid/lfm-2.5-2.6b:free", "status": "rate_limited", "http": 429, "latency_ms": 83, "err": null}
-{"ts": "2026-11-10T16:30:22.995210+00:00", "provider": "ollama", "model": "nemotron-3-nano:30b", "status": "bad_response", "http": 410, "latency_ms": 119, "err": "{\"error\":{\"message\":\"nemotron-3-nano:30b was retired on November 9, 2026. Try glm-5.3-flash:cloud. (ref: 69717463-fd63-4596-b212-3235fd5a3b6a)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:23.002019+00:00", "provider": "groq", "model": "openai/gpt-oss-120b", "status": "ok", "http": 200, "latency_ms": 284, "err": null}
-{"ts": "2026-11-10T16:30:23.002815+00:00", "provider": "ollama", "model": "gpt-oss:20b", "status": "quota_exhausted", "http": 402, "latency_ms": 129, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: bcd77091-f8d1-45ca-aebe-d5ffcff2e13c)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:23.038018+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-lightning:free", "status": "rate_limited", "http": 429, "latency_ms": 104, "err": null}
-{"ts": "2026-11-10T16:30:23.052001+00:00", "provider": "cloudflare", "model": "@cf/google/gemma-2b-it-lora", "status": "ok", "http": 200, "latency_ms": 329, "err": null}
-{"ts": "2026-11-10T16:30:23.091290+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "status": "rate_limited", "http": 429, "latency_ms": 53, "err": null}
-{"ts": "2026-11-10T16:30:23.124417+00:00", "provider": "ollama", "model": "nemotron-3-ultra", "status": "quota_exhausted", "http": 402, "latency_ms": 129, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 5be797ab-df0e-4709-9a34-cfacd9435801)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:23.136082+00:00", "provider": "ollama", "model": "gemma4:31b", "status": "quota_exhausted", "http": 402, "latency_ms": 133, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 190138fe-17be-413e-993f-76103d1cfd6b)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
-{"ts": "2026-11-10T16:30:23.181141+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 89, "err": null}
-{"ts": "2026-11-10T16:30:23.231680+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 50, "err": null}
-{"ts": "2026-11-10T16:30:23.250734+00:00", "provider": "openrouter", "model": "dots-studio/dots-3-note-preview:free", "status": "rate_limited", "http": 429, "latency_ms": 533, "err": null}
-{"ts": "2026-11-10T16:30:23.251720+00:00", "provider": "mistral", "model": "voxtral-small-2507", "status": "ok", "http": 200, "latency_ms": 530, "err": null}
-{"ts": "2026-11-10T16:30:23.397501+00:00", "provider": "cloudflare", "model": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b", "status": "ok", "http": 200, "latency_ms": 345, "err": null}
-{"ts": "2026-11-10T16:30:23.409523+00:00", "provider": "zai", "model": "glm-5.3-flashx-legal", "status": "rate_limited", "http": 429, "latency_ms": 688, "err": null}
-{"ts": "2026-11-10T16:30:23.657848+00:00", "provider": "cloudflare", "model": "@cf/zai-org/glm-4.7-flash", "status": "ok", "http": 200, "latency_ms": 260, "err": null}
-{"ts": "2026-11-10T16:30:23.766950+00:00", "provider": "groq", "model": "openai/gpt-oss-20b", "status": "ok", "http": 200, "latency_ms": 1048, "err": null}
-{"ts": "2026-11-10T16:30:23.964373+00:00", "provider": "cloudflare", "model": "@cf/meta-llama/llama-2-7b-chat-hf-lora", "status": "ok", "http": 200, "latency_ms": 306, "err": null}
-{"ts": "2026-11-10T16:30:24.005699+00:00", "provider": "kilo", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "status": "ok", "http": 200, "latency_ms": 1282, "err": null}
-{"ts": "2026-11-10T16:30:24.163543+00:00", "provider": "kilo", "model": "kilo-auto/free", "status": "ok", "http": 200, "latency_ms": 1440, "err": null}
-{"ts": "2026-11-10T16:30:24.331256+00:00", "provider": "cloudflare", "model": "@cf/moonshotai/kimi-k2.7-code", "status": "ok", "http": 200, "latency_ms": 1608, "err": null}
-{"ts": "2026-11-10T16:30:24.585560+00:00", "provider": "cloudflare", "model": "@cf/qwen/qwq-32b", "status": "ok", "http": 200, "latency_ms": 254, "err": null}
-{"ts": "2026-11-10T16:30:25.652545+00:00", "provider": "cloudflare", "model": "@cf/deepseek-ai/deepseek-v4-pro-0813", "status": "ok", "http": 200, "latency_ms": 1688, "err": null}
-{"ts": "2026-11-10T16:30:32.818306+00:00", "provider": "nvidia", "model": "google/gemma-4-31b-it", "status": "timeout", "http": null, "latency_ms": 10099, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:30:32.818385+00:00", "provider": "nvidia", "model": "deepseek-ai/deepseek-v4.1-flash", "status": "timeout", "http": null, "latency_ms": 10099, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:30:33.017651+00:00", "provider": "nvidia", "model": "meta/llama-3.2-90b-vision-instruct", "status": "ok", "http": 200, "latency_ms": 199, "err": null}
-{"ts": "2026-11-10T16:30:40.125833+00:00", "provider": "nvidia", "model": "meta/muse-glimmer-30b", "status": "ok", "http": 200, "latency_ms": 7307, "err": null}
-{"ts": "2026-11-10T16:30:40.933037+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3-ultra-550b-a55b", "status": "ok", "http": 200, "latency_ms": 807, "err": null}
-{"ts": "2026-11-10T16:30:41.044450+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "status": "ok", "http": 200, "latency_ms": 111, "err": null}
-{"ts": "2026-11-10T16:30:43.049568+00:00", "provider": "nvidia", "model": "nvidia/ising-calibration-1.5-31b", "status": "timeout", "http": null, "latency_ms": 10031, "err": "The read operation timed out"}
-{"ts": "2026-11-10T16:30:51.096850+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10052, "err": "The read operation timed out"}
 {"ts": "2026-11-10T17:00:10.840123+00:00", "provider": "ollama", "model": "nemotron-3-super", "status": "quota_exhausted", "http": 402, "latency_ms": 166, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: 95ebda16-d0c3-4792-a349-b47021426643)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
 {"ts": "2026-11-10T17:00:10.861689+00:00", "provider": "ollama", "model": "gpt-oss:120b", "status": "quota_exhausted", "http": 402, "latency_ms": 187, "err": "{\"error\":{\"message\":\"Add usage credits or subscribe and save up to 66%: https://ollama.com/plans (ref: e8eae4da-b810-4cb3-8907-cf2b1bc3737d)\",\"type\":\"api_error\",\"param\":null,\"code\":null}}\n"}
 {"ts": "2026-11-10T17:00:10.868831+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free", "status": "rate_limited", "http": 429, "latency_ms": 200, "err": null}
@@ -57496,3 +57454,18 @@
 {"ts": "2026-12-10T16:00:12.651573+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3-ultra-550b-a55b", "status": "ok", "http": 200, "latency_ms": 785, "err": null}
 {"ts": "2026-12-10T16:00:12.866783+00:00", "provider": "llm7", "model": "gemma4:31b", "status": "ok", "http": 200, "latency_ms": 995, "err": null}
 {"ts": "2026-12-10T16:00:22.080186+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10030, "err": "The read operation timed out"}
+{"ts": "2026-12-10T16:30:47.832158+00:00", "provider": "zen", "model": "flint-v1.1-free", "status": "rate_limited", "http": 429, "latency_ms": 95, "err": null}
+{"ts": "2026-12-10T16:30:47.850990+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free", "status": "rate_limited", "http": 429, "latency_ms": 121, "err": null}
+{"ts": "2026-12-10T16:30:47.857025+00:00", "provider": "openrouter", "model": "recursive/flint-v1.1:free", "status": "rate_limited", "http": 429, "latency_ms": 128, "err": null}
+{"ts": "2026-12-10T16:30:47.890959+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "status": "rate_limited", "http": 429, "latency_ms": 33, "err": null}
+{"ts": "2026-12-10T16:30:47.899639+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3.5-lightning-30b-a3b", "status": "ok", "http": 200, "latency_ms": 167, "err": null}
+{"ts": "2026-12-10T16:30:47.907449+00:00", "provider": "groq", "model": "openai/gpt-oss-120b", "status": "ok", "http": 200, "latency_ms": 176, "err": null}
+{"ts": "2026-12-10T16:30:47.918739+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-lightning:free", "status": "rate_limited", "http": 429, "latency_ms": 67, "err": null}
+{"ts": "2026-12-10T16:30:47.925032+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 33, "err": null}
+{"ts": "2026-12-10T16:30:47.935522+00:00", "provider": "groq", "model": "openai/gpt-oss-20b", "status": "ok", "http": 200, "latency_ms": 205, "err": null}
+{"ts": "2026-12-10T16:30:47.964273+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 45, "err": null}
+{"ts": "2026-12-10T16:30:48.018467+00:00", "provider": "mistral", "model": "voxtral-small-2507", "status": "ok", "http": 200, "latency_ms": 285, "err": null}
+{"ts": "2026-12-10T16:30:48.167378+00:00", "provider": "cloudflare", "model": "@cf/zai-org/glm-4.7-flash", "status": "ok", "http": 200, "latency_ms": 434, "err": null}
+{"ts": "2026-12-10T16:30:48.378531+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3-ultra-550b-a55b", "status": "ok", "http": 200, "latency_ms": 646, "err": null}
+{"ts": "2026-12-10T16:30:48.942538+00:00", "provider": "llm7", "model": "gemma4:31b", "status": "ok", "http": 200, "latency_ms": 1208, "err": null}
+{"ts": "2026-12-10T16:30:57.925718+00:00", "provider": "nvidia", "model": "z-ai/glm-5.3-flash", "status": "timeout", "http": null, "latency_ms": 10025, "err": "The read operation timed out"}
