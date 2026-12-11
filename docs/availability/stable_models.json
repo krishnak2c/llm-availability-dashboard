@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:50:37.341118+00:00",
+  "updated": "2026-12-11T23:24:22.354345+00:00",
   "providers": {
     "groq": {
       "name": "Groq",
@@ -122,6 +122,20 @@
             "function_calling",
             "tool_choice",
             "response_schema",
+            "reasoning"
+          ],
+          "params_b": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "thinkingmachines/inkling-2-small",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
             "reasoning"
           ],
           "params_b": null
