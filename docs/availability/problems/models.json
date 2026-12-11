@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:32:00.370915+00:00",
+  "updated": "2026-12-11T05:50:37.341118+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -90,20 +90,6 @@
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 20.0
-        },
-        {
           "id": "allam-2-7b",
           "name": "allam-2-7b",
           "context": 4096,
@@ -137,6 +123,20 @@
             "reasoning"
           ],
           "params_b": 27.0
+        },
+        {
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 20.0
         }
       ],
       "error": null
@@ -604,6 +604,34 @@
       "url": "https://llm7.io",
       "models": [
         {
+          "id": "claude-opus-4-6",
+          "name": "claude-opus-4-6",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "deepseek-v4-flash-0731-fast",
+          "name": "deepseek-v4-flash-0731-fast",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemini-3.8-flash",
+          "name": "gemini-3.8-flash",
+          "context": 1048576,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemma-4-uncensored",
+          "name": "gemma-4-uncensored",
+          "context": 256000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
@@ -618,9 +646,23 @@
           "params_b": 20.0
         },
         {
+          "id": "mimo-v2.6-pro",
+          "name": "mimo-v2.6-pro",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
           "id": "mistral-Nemo-Instruct-2407",
           "name": "mistral-Nemo-Instruct-2407",
           "context": 128000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "muse-spark-open",
+          "name": "muse-spark-open",
+          "context": 1000000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         }
@@ -644,7 +686,57 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [],
+      "models": [
+        {
+          "id": "kilo-auto/free",
+          "name": "Auto Free",
+          "context": 256000,
+          "limits": "free tier",
+          "params_b": null
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "name": "LiquidAI: LFM3-1.7B (free)",
+          "context": 262144,
+          "limits": "free tier",
+          "params_b": 1.7
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+          "context": 1000000,
+          "limits": "free tier",
+          "params_b": null
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+          "context": 1000000,
+          "limits": "free tier",
+          "params_b": null
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "NVIDIA: Nemotron 3 Ultra (free)",
+          "context": 1000000,
+          "limits": "free tier",
+          "params_b": 550.0
+        },
+        {
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+          "context": 256000,
+          "limits": "free tier",
+          "params_b": 30.0
+        },
+        {
+          "id": "openrouter/free",
+          "name": "OpenRouter Free Models Router",
+          "context": 200000,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "zen": {
@@ -652,8 +744,8 @@
       "url": "https://opencode.ai/zen",
       "models": [
         {
-          "id": "flint-v1.1-free",
-          "name": "flint-v1.1-free",
+          "id": "hy4-flash-free",
+          "name": "hy4-flash-free",
           "context": null,
           "limits": "free tier",
           "params_b": null
