@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-11T23:24:22.354345+00:00",
+  "updated": "2026-12-12T14:44:58.927833+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
       "url": "https://openrouter.ai",
       "models": [
-        {
-          "id": "meta/muse-ember-1.1:free",
-          "name": "Meta: Muse Ember 1.1 (free)",
-          "context": 1048576,
-          "limits": "20 req/min · 50 req/day",
-          "params_b": null
-        },
         {
           "id": "~recursive/flint-latest:free",
           "name": "Recursive: Flint Latest (free)",
@@ -167,11 +160,32 @@
       "url": "https://llm7.io",
       "models": [
         {
+          "id": "gemma4:31b",
+          "name": "gemma4:31b",
+          "context": 256000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": 31.0
+        },
+        {
           "id": "gpt-oss:20b",
           "name": "gpt-oss:20b",
           "context": 128000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 20.0
+        },
+        {
+          "id": "minimax-m2.7",
+          "name": "minimax-m2.7",
+          "context": 180000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "mistral-Nemo-Instruct-2407",
+          "name": "mistral-Nemo-Instruct-2407",
+          "context": 128000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         }
       ],
       "error": null
