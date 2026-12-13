@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:44:58.927833+00:00",
+  "updated": "2026-12-13T05:56:45.964764+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -19,6 +19,27 @@
       "name": "Groq",
       "url": "https://console.groq.com",
       "models": [
+        {
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 20.0
+        },
+        {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
+        },
         {
           "id": "qwen/qwen3.8-27b",
           "name": "qwen/qwen3.8-27b",
@@ -46,27 +67,6 @@
             "prompt_caching"
           ],
           "params_b": 120.0
-        },
-        {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 20.0
-        },
-        {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
         }
       ],
       "error": null
@@ -99,6 +99,13 @@
             "tool_choice",
             "response_schema"
           ],
+          "params_b": null
+        },
+        {
+          "id": "nvidia/nemotron-3.5-content-safety",
+          "name": "nvidia/nemotron-3.5-content-safety",
+          "context": null,
+          "limits": "40 req/min",
           "params_b": null
         },
         {
