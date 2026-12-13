@@ -7,19 +7,14 @@
     "nvidia-nemotron3nanoomni30ba3breasoning",
     "nvidia-inkling2small",
     "openrouter-museember11",
-    "llm7-mistralnemoinstruct",
     "zai-glm45flash",
-    "llm7-gptoss20b",
+    "nvidia-step5",
     "openrouter-openrouterfree",
-    "openrouter-nemotron35supervl",
+    "nvidia-mistrallarge41ta52b",
+    "nvidia-minimaxm31flash",
     "nvidia-nemotron35lightning30ba3b",
-    "openrouter-~recursiveflintlatest",
-    "llm7-minimaxm27",
-    "openrouter-recursiveflintv11",
-    "openrouter-liquidlfm3",
     "nvidia-glm53flash",
-    "nvidia-kimik31pro",
-    "openrouter-nemotron35lightning"
+    "nvidia-kimik31pro"
   ],
   "chain": [
     {
@@ -65,22 +60,16 @@
       "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
-      "id": "llm7-mistralnemoinstruct",
-      "baseUrl": "https://api.llm7.io/v1",
-      "model": "mistral-Nemo-Instruct-2407",
-      "apiKeyEnv": "LLM7_API_KEY"
-    },
-    {
       "id": "zai-glm45flash",
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "model": "glm-4.5-flash",
       "apiKeyEnv": "ZAI_API_KEY"
     },
     {
-      "id": "llm7-gptoss20b",
-      "baseUrl": "https://api.llm7.io/v1",
-      "model": "gpt-oss:20b",
-      "apiKeyEnv": "LLM7_API_KEY"
+      "id": "nvidia-step5",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "stepfun-ai/step-5-preview",
+      "apiKeyEnv": "NIM_API_KEY"
     },
     {
       "id": "openrouter-openrouterfree",
@@ -89,40 +78,22 @@
       "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
-      "id": "openrouter-nemotron35supervl",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
+      "id": "nvidia-mistrallarge41ta52b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "mistralai/mistral-large-4-1t-a52b",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-minimaxm31flash",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "apiKeyEnv": "NIM_API_KEY"
     },
     {
       "id": "nvidia-nemotron35lightning30ba3b",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
-      "id": "openrouter-~recursiveflintlatest",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "~recursive/flint-latest:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
-    },
-    {
-      "id": "llm7-minimaxm27",
-      "baseUrl": "https://api.llm7.io/v1",
-      "model": "minimax-m2.7",
-      "apiKeyEnv": "LLM7_API_KEY"
-    },
-    {
-      "id": "openrouter-recursiveflintv11",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "recursive/flint-v1.1:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
-    },
-    {
-      "id": "openrouter-liquidlfm3",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "liquid/lfm-3-1.7b:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
       "id": "nvidia-glm53flash",
@@ -135,12 +106,6 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "moonshotai/kimi-k3.1-pro",
       "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
-      "id": "openrouter-nemotron35lightning",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "nvidia/nemotron-3.5-lightning:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
     }
   ],
   "modelAllowlist": [
@@ -148,33 +113,28 @@
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
     "glm-4.5-flash",
-    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
-    "liquid/lfm-3-1.7b:free",
     "meta/muse-ember-1.1:free",
     "mimo-v2.5-free",
-    "minimax-m2.7",
     "minimaxai/minimax-m3",
-    "mistral-Nemo-Instruct-2407",
+    "minimaxai/minimax-m3.1-flash",
+    "mistralai/mistral-large-4-1t-a52b",
     "moonshotai/kimi-k3.1-pro",
     "nemotron-3-ultra-free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia/nemotron-3.5-super-vl:free",
     "openrouter/free",
     "poolside/laguna-xs-2.1",
     "qwen/qwen3.8-27b-free",
-    "recursive/flint-v1.1:free",
+    "stepfun-ai/step-5-preview",
     "thinkingmachines/inkling",
     "thinkingmachines/inkling-2-mini",
     "thinkingmachines/inkling-2-small",
     "z-ai/glm-5.2",
-    "z-ai/glm-5.3-flash",
-    "~recursive/flint-latest:free"
+    "z-ai/glm-5.3-flash"
   ]
 }

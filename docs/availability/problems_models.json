@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:56:45.964764+00:00",
+  "updated": "2026-12-13T21:28:57.437232+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -126,6 +126,18 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 8.0
+        },
+        {
+          "id": "nvidia/nemotron-3.5-bolt-e4b",
+          "name": "nvidia/nemotron-3.5-bolt-e4b",
+          "context": null,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema"
+          ],
+          "params_b": null
         },
         {
           "id": "nvidia/riva-translate-4b-instruct-v2",
