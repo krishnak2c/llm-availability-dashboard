@@ -7,11 +7,12 @@
     "nvidia-nemotron3nanoomni30ba3breasoning",
     "nvidia-inkling2small",
     "openrouter-museember11",
-    "zai-glm45flash",
-    "nvidia-step5",
     "openrouter-openrouterfree",
+    "nvidia-step5",
     "nvidia-mistrallarge41ta52b",
+    "zai-glm45flash",
     "nvidia-minimaxm31flash",
+    "llm7-gptoss20b",
     "nvidia-nemotron35lightning30ba3b",
     "nvidia-glm53flash",
     "nvidia-kimik31pro"
@@ -60,10 +61,10 @@
       "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
-      "id": "zai-glm45flash",
-      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
-      "model": "glm-4.5-flash",
-      "apiKeyEnv": "ZAI_API_KEY"
+      "id": "openrouter-openrouterfree",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "openrouter/free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
       "id": "nvidia-step5",
@@ -72,22 +73,28 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "openrouter-openrouterfree",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "openrouter/free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
-    },
-    {
       "id": "nvidia-mistrallarge41ta52b",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "mistralai/mistral-large-4-1t-a52b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
+      "id": "zai-glm45flash",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4.5-flash",
+      "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
       "id": "nvidia-minimaxm31flash",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "minimaxai/minimax-m3.1-flash",
       "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "llm7-gptoss20b",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "gpt-oss:20b",
+      "apiKeyEnv": "LLM7_API_KEY"
     },
     {
       "id": "nvidia-nemotron35lightning30ba3b",
@@ -113,6 +120,7 @@
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
     "glm-4.5-flash",
+    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
