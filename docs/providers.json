@@ -8,12 +8,15 @@
     "nvidia-inkling2small",
     "openrouter-museember11",
     "openrouter-openrouterfree",
+    "llm7-gemma431b",
     "nvidia-step5",
-    "nvidia-mistrallarge41ta52b",
     "zai-glm45flash",
     "nvidia-minimaxm31flash",
-    "llm7-gptoss20b",
+    "llm7-mistralnemoinstruct",
     "nvidia-nemotron35lightning30ba3b",
+    "openrouter-~recursiveflintlatest",
+    "llm7-minimaxm27",
+    "openrouter-liquidlfm3",
     "nvidia-glm53flash",
     "nvidia-kimik31pro"
   ],
@@ -67,15 +70,15 @@
       "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
+      "id": "llm7-gemma431b",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "gemma4:31b",
+      "apiKeyEnv": "LLM7_API_KEY"
+    },
+    {
       "id": "nvidia-step5",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "stepfun-ai/step-5-preview",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
-      "id": "nvidia-mistrallarge41ta52b",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "mistralai/mistral-large-4-1t-a52b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -91,9 +94,9 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "llm7-gptoss20b",
+      "id": "llm7-mistralnemoinstruct",
       "baseUrl": "https://api.llm7.io/v1",
-      "model": "gpt-oss:20b",
+      "model": "mistral-Nemo-Instruct-2407",
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
@@ -101,6 +104,24 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "openrouter-~recursiveflintlatest",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "~recursive/flint-latest:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "llm7-minimaxm27",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "minimax-m2.7",
+      "apiKeyEnv": "LLM7_API_KEY"
+    },
+    {
+      "id": "openrouter-liquidlfm3",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "liquid/lfm-3-1.7b:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
       "id": "nvidia-glm53flash",
@@ -119,16 +140,18 @@
     "deepseek-ai/deepseek-v4-flash-0731",
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
+    "gemma4:31b",
     "glm-4.5-flash",
-    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
+    "liquid/lfm-3-1.7b:free",
     "meta/muse-ember-1.1:free",
     "mimo-v2.5-free",
+    "minimax-m2.7",
     "minimaxai/minimax-m3",
     "minimaxai/minimax-m3.1-flash",
-    "mistralai/mistral-large-4-1t-a52b",
+    "mistral-Nemo-Instruct-2407",
     "moonshotai/kimi-k3.1-pro",
     "nemotron-3-ultra-free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -143,6 +166,7 @@
     "thinkingmachines/inkling-2-mini",
     "thinkingmachines/inkling-2-small",
     "z-ai/glm-5.2",
-    "z-ai/glm-5.3-flash"
+    "z-ai/glm-5.3-flash",
+    "~recursive/flint-latest:free"
   ]
 }
