@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:59:15.074388+00:00",
+  "updated": "2026-12-16T05:55:15.548327+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -11,6 +11,13 @@
           "context": 1048576,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
+        },
+        {
+          "id": "openrouter/free",
+          "name": "Free Models Router",
+          "context": 200000,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
         }
       ],
       "error": null
@@ -19,20 +26,6 @@
       "name": "Groq",
       "url": "https://console.groq.com",
       "models": [
-        {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 20.0
-        },
         {
           "id": "openai/gpt-oss-120b",
           "name": "openai/gpt-oss-120b",
@@ -48,11 +41,18 @@
           "params_b": 120.0
         },
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
+          "context": 131072,
           "limits": "varies per model",
-          "params_b": 7.0
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 20.0
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -67,6 +67,13 @@
             "reasoning"
           ],
           "params_b": 27.0
+        },
+        {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
         }
       ],
       "error": null
@@ -88,13 +95,6 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 550.0
-        },
-        {
-          "id": "nvidia/nemotron-3.5-content-safety",
-          "name": "nvidia/nemotron-3.5-content-safety",
-          "context": null,
-          "limits": "40 req/min",
-          "params_b": null
         },
         {
           "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -128,6 +128,20 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": null
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "qwen/qwen4-35b-a3b",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": 35.0
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
@@ -344,17 +358,6 @@
           "context": 15000,
           "limits": "10k neurons/day",
           "params_b": 7.0
-        },
-        {
-          "id": "@cf/zai-org/glm-4.7-flash",
-          "name": "@cf/zai-org/glm-4.7-flash",
-          "context": 131072,
-          "limits": "10k neurons/day",
-          "capabilities": [
-            "function_calling",
-            "reasoning"
-          ],
-          "params_b": null
         },
         {
           "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
