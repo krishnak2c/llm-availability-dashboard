@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:11:17.283838+00:00",
+  "updated": "2026-12-17T00:01:44.939283+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -67,6 +67,13 @@
           "context": 262144,
           "limits": "20 req/min · 50 req/day",
           "params_b": 31.0
+        },
+        {
+          "id": "openrouter/free",
+          "name": "Free Models Router",
+          "context": 200000,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
         }
       ],
       "error": null
