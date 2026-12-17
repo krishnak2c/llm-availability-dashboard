@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:01:44.939283+00:00",
+  "updated": "2026-12-17T05:48:07.993961+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -97,6 +97,13 @@
           "params_b": 27.0
         },
         {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
+        },
+        {
           "id": "openai/gpt-oss-120b",
           "name": "openai/gpt-oss-120b",
           "context": 131072,
@@ -109,13 +116,6 @@
             "prompt_caching"
           ],
           "params_b": 120.0
-        },
-        {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -665,15 +665,7 @@
     "orca": {
       "name": "Orca Router",
       "url": "https://orcarouter.ai",
-      "models": [
-        {
-          "id": "deepseek/deepseek-v4.1-flash-1214-free",
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (Free)",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     }
   }
