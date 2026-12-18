@@ -11,6 +11,7 @@
     "openrouter-openrouterfree",
     "nvidia-minimaxm31flash",
     "llm7-gemma431b",
+    "llm7-mistralnemoinstruct",
     "nvidia-step5",
     "nvidia-nemotron35bolte4b",
     "openrouter-~recursiveflintlatest",
@@ -19,7 +20,8 @@
     "openrouter-recursiveflintv11",
     "nvidia-glm53flash",
     "openrouter-nemotron35lightning",
-    "nvidia-kimik31pro"
+    "nvidia-kimik31pro",
+    "openrouter-gemma426ba4bit"
   ],
   "chain": [
     {
@@ -89,6 +91,12 @@
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
+      "id": "llm7-mistralnemoinstruct",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "mistral-Nemo-Instruct-2407",
+      "apiKeyEnv": "LLM7_API_KEY"
+    },
+    {
       "id": "nvidia-step5",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "stepfun-ai/step-5-preview",
@@ -141,6 +149,12 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "moonshotai/kimi-k3.1-pro",
       "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "openrouter-gemma426ba4bit",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
     }
   ],
   "modelAllowlist": [
@@ -149,12 +163,14 @@
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
     "glm-4.5-flash",
+    "google/gemma-4-26b-a4b-it:free",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
     "mimo-v2.5-free",
     "minimaxai/minimax-m3",
     "minimaxai/minimax-m3.1-flash",
+    "mistral-Nemo-Instruct-2407",
     "moonshotai/kimi-k3.1-pro",
     "nemotron-3-ultra-free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
