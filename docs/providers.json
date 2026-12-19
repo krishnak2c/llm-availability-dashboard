@@ -1,13 +1,15 @@
 {
   "order": [
     "nvidia-qwen435ba3b",
-    "nvidia-inkling2mini",
     "nvidia-nemotron3nanoomni30ba3breasoning",
-    "nvidia-lagunaxs21",
     "nvidia-nemotron35lightning30ba3b",
-    "nvidia-nemotron35supervl120ba12b",
+    "nvidia-inkling2mini",
+    "nvidia-lagunaxs21",
     "nvidia-inkling2small",
+    "nvidia-nemotron35supervl120ba12b",
+    "zai-glm45flash",
     "llm7-gemma431b",
+    "llm7-gptoss20b",
     "llm7-mistralnemoinstruct",
     "nvidia-minimaxm31flash",
     "nvidia-nemotron35bolte4b",
@@ -23,21 +25,9 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-inkling2mini",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "thinkingmachines/inkling-2-mini",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
       "id": "nvidia-nemotron3nanoomni30ba3breasoning",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
-      "id": "nvidia-lagunaxs21",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "poolside/laguna-xs-2.1",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -47,9 +37,15 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-nemotron35supervl120ba12b",
+      "id": "nvidia-inkling2mini",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "model": "thinkingmachines/inkling-2-mini",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-lagunaxs21",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "poolside/laguna-xs-2.1",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -59,9 +55,27 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
+      "id": "nvidia-nemotron35supervl120ba12b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "zai-glm45flash",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4.5-flash",
+      "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
       "id": "llm7-gemma431b",
       "baseUrl": "https://api.llm7.io/v1",
       "model": "gemma4:31b",
+      "apiKeyEnv": "LLM7_API_KEY"
+    },
+    {
+      "id": "llm7-gptoss20b",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "gpt-oss:20b",
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
@@ -106,6 +120,8 @@
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
+    "glm-4.5-flash",
+    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
