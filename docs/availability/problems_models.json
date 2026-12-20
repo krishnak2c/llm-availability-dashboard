@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:19:41.918127+00:00",
+  "updated": "2026-12-20T21:33:40.265630+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -150,6 +150,19 @@
           "capabilities": [
             "function_calling",
             "tool_choice"
+          ],
+          "params_b": null
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini",
+          "name": "thinkingmachines/inkling-2-mini",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning"
           ],
           "params_b": null
         },
