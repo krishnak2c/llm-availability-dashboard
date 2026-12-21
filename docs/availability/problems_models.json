@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:34:07.229737+00:00",
+  "updated": "2026-12-21T15:09:54.522393+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -143,6 +143,13 @@
           "params_b": 4.0
         },
         {
+          "id": "poolside/laguna-xs-2.1",
+          "name": "poolside/laguna-xs-2.1",
+          "context": null,
+          "limits": "40 req/min",
+          "params_b": null
+        },
+        {
           "id": "stepfun-ai/step-5-preview",
           "name": "stepfun-ai/step-5-preview",
           "context": null,
@@ -186,6 +193,23 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": null
+        }
+      ],
+      "error": null
+    },
+    "cloudflare": {
+      "name": "Cloudflare AI",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "models": [
+        {
+          "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "name": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "context": 131000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling"
+          ],
+          "params_b": 17.0
         }
       ],
       "error": null
