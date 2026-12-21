@@ -7,10 +7,9 @@
     "nvidia-inkling2mini",
     "nvidia-lagunaxs21",
     "nvidia-inkling2small",
-    "llm7-gemma431b",
     "llm7-mistralnemoinstruct",
+    "llm7-gemma431b",
     "zai-glm45flash",
-    "llm7-gptoss20b",
     "nvidia-nemotron35bolte4b",
     "nvidia-minimaxm31flash",
     "nvidia-step5",
@@ -60,15 +59,15 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "llm7-gemma431b",
-      "baseUrl": "https://api.llm7.io/v1",
-      "model": "gemma4:31b",
-      "apiKeyEnv": "LLM7_API_KEY"
-    },
-    {
       "id": "llm7-mistralnemoinstruct",
       "baseUrl": "https://api.llm7.io/v1",
       "model": "mistral-Nemo-Instruct-2407",
+      "apiKeyEnv": "LLM7_API_KEY"
+    },
+    {
+      "id": "llm7-gemma431b",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "gemma4:31b",
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
@@ -76,12 +75,6 @@
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "model": "glm-4.5-flash",
       "apiKeyEnv": "ZAI_API_KEY"
-    },
-    {
-      "id": "llm7-gptoss20b",
-      "baseUrl": "https://api.llm7.io/v1",
-      "model": "gpt-oss:20b",
-      "apiKeyEnv": "LLM7_API_KEY"
     },
     {
       "id": "nvidia-nemotron35bolte4b",
@@ -114,7 +107,6 @@
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
     "glm-4.5-flash",
-    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
