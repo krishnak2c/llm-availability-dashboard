@@ -3,13 +3,14 @@
     "nvidia-nemotron35supervl120ba12b",
     "nvidia-nemotron3nanoomni30ba3breasoning",
     "nvidia-nemotron35lightning30ba3b",
-    "nvidia-inkling2mini",
     "nvidia-lagunaxs21",
-    "nvidia-qwen435ba3b",
+    "nvidia-inkling2mini",
     "nvidia-inkling2small",
+    "nvidia-qwen435ba3b",
     "llm7-mistralnemoinstruct",
     "llm7-gemma431b",
     "zai-glm45flash",
+    "llm7-gptoss20b",
     "nvidia-nemotron3ultra550ba55b",
     "nvidia-nemotron35bolte4b",
     "nvidia-minimaxm31flash",
@@ -36,27 +37,27 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-inkling2mini",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "thinkingmachines/inkling-2-mini",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
       "id": "nvidia-lagunaxs21",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "poolside/laguna-xs-2.1",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-qwen435ba3b",
+      "id": "nvidia-inkling2mini",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "qwen/qwen4-35b-a3b",
+      "model": "thinkingmachines/inkling-2-mini",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
       "id": "nvidia-inkling2small",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "thinkingmachines/inkling-2-small",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "nvidia-qwen435ba3b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "qwen/qwen4-35b-a3b",
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
@@ -76,6 +77,12 @@
       "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
       "model": "glm-4.5-flash",
       "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
+      "id": "llm7-gptoss20b",
+      "baseUrl": "https://api.llm7.io/v1",
+      "model": "gpt-oss:20b",
+      "apiKeyEnv": "LLM7_API_KEY"
     },
     {
       "id": "nvidia-nemotron3ultra550ba55b",
@@ -114,6 +121,7 @@
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
     "glm-4.5-flash",
+    "gpt-oss:20b",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
