@@ -6,11 +6,11 @@
     "nvidia-lagunaxs21",
     "nvidia-inkling2small",
     "nvidia-inkling2mini",
-    "nvidia-qwen435ba3b",
     "llm7-mistralnemoinstruct",
     "llm7-gemma431b",
+    "nvidia-qwen435ba3b",
+    "zai-glm45flash",
     "nvidia-nemotron3ultra550ba55b",
-    "openrouter-nemotron35supervl",
     "nvidia-nemotron35bolte4b",
     "nvidia-minimaxm31flash",
     "nvidia-step5",
@@ -54,12 +54,6 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
-      "id": "nvidia-qwen435ba3b",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "qwen/qwen4-35b-a3b",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
       "id": "llm7-mistralnemoinstruct",
       "baseUrl": "https://api.llm7.io/v1",
       "model": "mistral-Nemo-Instruct-2407",
@@ -72,16 +66,22 @@
       "apiKeyEnv": "LLM7_API_KEY"
     },
     {
+      "id": "nvidia-qwen435ba3b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "qwen/qwen4-35b-a3b",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "zai-glm45flash",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4.5-flash",
+      "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
       "id": "nvidia-nemotron3ultra550ba55b",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "apiKeyEnv": "NIM_API_KEY"
-    },
-    {
-      "id": "openrouter-nemotron35supervl",
-      "baseUrl": "https://openrouter.ai/api/v1",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "apiKeyEnv": "OPENROUTER_API_KEY"
     },
     {
       "id": "nvidia-nemotron35bolte4b",
@@ -113,6 +113,7 @@
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
+    "glm-4.5-flash",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
@@ -126,7 +127,6 @@
     "nvidia/nemotron-3.5-bolt-e4b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia/nemotron-3.5-super-vl:free",
     "poolside/laguna-xs-2.1",
     "qwen/qwen3.8-27b-free",
     "qwen/qwen4-35b-a3b",
