@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:00:45.858141+00:00",
+  "updated": "2026-12-25T02:31:03.078451+00:00",
   "providers": {
     "cloudflare": {
       "@cf/thinkingmachines/inkling-2-small": {
@@ -8,7 +8,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
         "samples_7d": 9,
-        "samples_30d": 370,
+        "samples_30d": 369,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -118,7 +118,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
         "samples_7d": 9,
-        "samples_30d": 370,
+        "samples_30d": 369,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -221,556 +221,6 @@
         ],
         "last_probe_ts": "2026-12-24T01:00:16.078193+00:00",
         "last_status": "auth_error"
-      },
-      "@cf/google/gemma-4-26b-a4b-it": {
-        "uptime_7d": 0.9881,
-        "uptime_30d": 0.9611,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "timeout",
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 394,
-        "p95_latency_ms": 1289,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 13,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.737778+00:00",
-        "last_status": "ok"
-      },
-      "@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9944,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 340,
-        "p95_latency_ms": 3375,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.671203+00:00",
-        "last_status": "ok"
-      },
-      "@cf/mistralai/mistral-small-3.1-24b-instruct": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9944,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 324,
-        "p95_latency_ms": 461,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:15.007719+00:00",
-        "last_status": "ok"
-      },
-      "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "auth_error",
-        "samples_7d": 16,
-        "samples_30d": 218,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          }
-        ],
-        "last_probe_ts": "2026-12-21T05:30:36.803410+00:00",
-        "last_status": "auth_error"
-      },
-      "@cf/daily-co/phonellm-mini-alpha-2": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9889,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 287,
-        "p95_latency_ms": 555,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.961000+00:00",
-        "last_status": "ok"
       },
       "@cf/aisingapore/gemma-sea-lion-v4-27b-it": {
         "uptime_7d": 1.0,
@@ -991,6 +441,116 @@
         ],
         "last_probe_ts": "2026-12-24T23:30:33.076591+00:00",
         "last_status": "ok"
+      },
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "auth_error",
+        "samples_7d": 16,
+        "samples_30d": 217,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          }
+        ],
+        "last_probe_ts": "2026-12-21T05:30:36.803410+00:00",
+        "last_status": "auth_error"
       },
       "@cf/ibm-granite/granite-4.0-h-micro": {
         "uptime_7d": 1.0,
@@ -1870,6 +1430,446 @@
           }
         ],
         "last_probe_ts": "2026-12-25T02:00:15.953577+00:00",
+        "last_status": "ok"
+      },
+      "@cf/google/gemma-4-26b-a4b-it": {
+        "uptime_7d": 0.9881,
+        "uptime_30d": 0.9611,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "timeout",
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 394,
+        "p95_latency_ms": 1289,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 13,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.081047+00:00",
+        "last_status": "ok"
+      },
+      "@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9944,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 340,
+        "p95_latency_ms": 3375,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.913475+00:00",
+        "last_status": "ok"
+      },
+      "@cf/daily-co/phonellm-mini-alpha-2": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9889,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 287,
+        "p95_latency_ms": 556,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.837250+00:00",
+        "last_status": "ok"
+      },
+      "@cf/mistralai/mistral-small-3.1-24b-instruct": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9944,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 318,
+        "p95_latency_ms": 461,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.189301+00:00",
         "last_status": "ok"
       },
       "@cf/cloudflare/clairic-flash": {
@@ -2974,226 +2974,6 @@
       }
     },
     "mistral": {
-      "ministral-14b-latest": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.5337,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 549,
-        "p50_latency_ms": 406,
-        "p95_latency_ms": 762,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.682431+00:00",
-        "last_status": "ok"
-      },
-      "codestral-latest": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.5512,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 537,
-        "p50_latency_ms": 376,
-        "p95_latency_ms": 692,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.692618+00:00",
-        "last_status": "ok"
-      },
       "ministral-14b-2512": {
         "uptime_7d": 0.9881,
         "uptime_30d": 0.5254,
@@ -4292,6 +4072,226 @@
           }
         ],
         "last_probe_ts": "2026-12-25T01:30:34.147402+00:00",
+        "last_status": "ok"
+      },
+      "codestral-latest": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.5512,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 537,
+        "p50_latency_ms": 382,
+        "p95_latency_ms": 692,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.016531+00:00",
+        "last_status": "ok"
+      },
+      "ministral-14b-latest": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.5337,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 549,
+        "p50_latency_ms": 406,
+        "p95_latency_ms": 762,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.962728+00:00",
         "last_status": "ok"
       },
       "mistral-medium-latest": {
@@ -8475,16 +8475,16 @@
         "last_status": "bad_response"
       }
     },
-    "openrouter": {
-      "inclusionai/ling-3.2-flash:free": {
-        "uptime_7d": null,
-        "uptime_30d": 0.0606,
+    "groq": {
+      "allam-2-7b": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9861,
         "rate_limited_7d": 0,
         "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 99,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 322,
+        "p95_latency_ms": 406,
         "hourly_uptime": [
           {
             "ok": 0,
@@ -8493,112 +8493,6 @@
           {
             "ok": 0,
             "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-11-27T21:00:10.723419+00:00",
-        "last_status": "not_found"
-      },
-      "nvidia/nemotron-3.5-super-vl:free": {
-        "uptime_7d": 0.2956,
-        "uptime_30d": 0.2272,
-        "rate_limited_7d": 111,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 159,
-        "samples_30d": 744,
-        "p50_latency_ms": 449,
-        "p95_latency_ms": 867,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
           },
           {
             "ok": 0,
@@ -8637,7 +8531,7 @@
             "total": 0
           },
           {
-            "ok": 12,
+            "ok": 14,
             "total": 14
           },
           {
@@ -8653,172 +8547,58 @@
             "total": 0
           },
           {
-            "ok": 0,
+            "ok": 14,
             "total": 14
           },
           {
             "ok": 0,
-            "total": 4
+            "total": 0
           },
           {
             "ok": 0,
-            "total": 4
+            "total": 0
           },
           {
             "ok": 0,
-            "total": 4
+            "total": 0
           },
           {
-            "ok": 0,
+            "ok": 14,
             "total": 14
           },
           {
             "ok": 0,
-            "total": 14
+            "total": 0
           },
           {
             "ok": 0,
-            "total": 14
+            "total": 0
           },
           {
             "ok": 0,
-            "total": 14
+            "total": 0
           },
           {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
+            "ok": 14,
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-25T02:00:14.879015+00:00",
+        "last_probe_ts": "2026-12-24T23:30:32.887041+00:00",
         "last_status": "ok"
       },
-      "nvidia/nemotron-3.5-lightning:free": {
-        "uptime_7d": 0.298,
-        "uptime_30d": 0.2325,
-        "rate_limited_7d": 106,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 151,
-        "samples_30d": 714,
-        "p50_latency_ms": 279,
-        "p95_latency_ms": 947,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 10,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T00:00:16.498345+00:00",
-        "last_status": "ok"
-      },
-      "baidu/ernie-5.5-flash-preview:free": {
-        "uptime_7d": null,
-        "uptime_30d": 0.2071,
+      "openai/gpt-oss-120b": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 1.0,
         "rate_limited_7d": 0,
         "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 309,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 268,
+        "p95_latency_ms": 407,
         "hourly_uptime": [
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8833,8 +8613,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8849,8 +8629,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8865,8 +8645,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8881,8 +8661,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8897,8 +8677,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -8913,462 +8693,22 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-07T13:00:18.385274+00:00",
-        "last_status": "not_found"
-      },
-      "particle-ai/particle-1:free": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0887,
-        "rate_limited_7d": 13,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 13,
-        "samples_30d": 462,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 1
-          }
-        ],
-        "last_probe_ts": "2026-12-22T23:00:17.708732+00:00",
-        "last_status": "rate_limited"
-      },
-      "nvidia/nemotron-3-ultra-550b-a55b:free": {
-        "uptime_7d": 0.0857,
-        "uptime_30d": 0.2023,
-        "rate_limited_7d": 137,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 245,
-        "samples_30d": 791,
-        "p50_latency_ms": 630,
-        "p95_latency_ms": 1202,
-        "hourly_uptime": [
-          {
-            "ok": 4,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 7
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 8,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 8,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.867785+00:00",
-        "last_status": "not_found"
-      },
-      "liquid/lfm-3-1.7b:free": {
-        "uptime_7d": 0.227,
-        "uptime_30d": 0.1958,
-        "rate_limited_7d": 126,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 163,
-        "samples_30d": 766,
-        "p50_latency_ms": 188,
-        "p95_latency_ms": 604,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 9
-          },
-          {
-            "ok": 9,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 8,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 11,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:33.838602+00:00",
+        "last_probe_ts": "2026-12-25T00:30:32.951272+00:00",
         "last_status": "ok"
       },
-      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-        "uptime_7d": 0.3355,
-        "uptime_30d": 0.2966,
-        "rate_limited_7d": 103,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 155,
-        "samples_30d": 708,
-        "p50_latency_ms": 220,
-        "p95_latency_ms": 364,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 3,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:34.241742+00:00",
-        "last_status": "ok"
-      },
-      "recursive/flint-v1.0:free": {
-        "uptime_7d": null,
-        "uptime_30d": 0.2454,
+      "openai/gpt-oss-20b": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 1.0,
         "rate_limited_7d": 0,
         "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 216,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 252,
+        "p95_latency_ms": 460,
         "hourly_uptime": [
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9383,8 +8723,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9399,8 +8739,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9415,8 +8755,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9431,8 +8771,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9447,8 +8787,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9463,356 +8803,26 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-03T17:00:14.356165+00:00",
-        "last_status": "not_found"
-      },
-      "openrouter/free": {
-        "uptime_7d": 0.3355,
-        "uptime_30d": 0.392,
-        "rate_limited_7d": 103,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 155,
-        "samples_30d": 625,
-        "p50_latency_ms": 520,
-        "p95_latency_ms": 2014,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 3,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:35.109746+00:00",
+        "last_probe_ts": "2026-12-25T00:30:33.022848+00:00",
         "last_status": "ok"
       },
-      "google/gemma-4-31b-it:free": {
-        "uptime_7d": 0.0174,
-        "uptime_30d": 0.013,
-        "rate_limited_7d": 283,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 288,
-        "samples_30d": 925,
-        "p50_latency_ms": 395,
-        "p95_latency_ms": 519,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 10
-          },
-          {
-            "ok": 1,
-            "total": 8
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 4
-          },
-          {
-            "ok": 0,
-            "total": 4
-          },
-          {
-            "ok": 0,
-            "total": 4
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:15.066226+00:00",
-        "last_status": "rate_limited"
-      },
-      "google/gemma-4-26b-a4b-it:free": {
-        "uptime_7d": 0.0165,
-        "uptime_30d": 0.0139,
-        "rate_limited_7d": 298,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 303,
-        "samples_30d": 1223,
-        "p50_latency_ms": 526,
-        "p95_latency_ms": 723,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 13
-          },
-          {
-            "ok": 2,
-            "total": 11
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 7
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:15.003205+00:00",
-        "last_status": "rate_limited"
-      },
-      "google/lyria-3-pro-preview": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
+      "qwen/qwen3.8-27b": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 1.0,
         "rate_limited_7d": 0,
-        "down_reason_7d": "quota_exhausted",
-        "samples_7d": 15,
-        "samples_30d": 78,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 359,
+        "p50_latency_ms": 162,
+        "p95_latency_ms": 812,
         "hourly_uptime": [
           {
             "ok": 0,
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9827,8 +8837,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9843,8 +8853,8 @@
             "total": 0
           },
           {
-            "ok": 0,
-            "total": 0
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
@@ -9859,6 +8869,26 @@
             "total": 0
           },
           {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
             "ok": 0,
             "total": 0
           },
@@ -9868,167 +8898,93 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
           },
           {
             "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
+            "total": 0
           },
           {
             "ok": 0,
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-21T22:30:35.146661+00:00",
-        "last_status": "quota_exhausted"
+        "last_probe_ts": "2026-12-25T01:30:33.703143+00:00",
+        "last_status": "ok"
       },
-      "google/lyria-3-clip-preview": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "quota_exhausted",
-        "samples_7d": 15,
-        "samples_30d": 78,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-21T22:30:35.174089+00:00",
-        "last_status": "quota_exhausted"
-      },
-      "scaledown/toolcall:free": {
+      "canopylabs/orpheus-v1-english": {
         "uptime_7d": 0.0,
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "bad_response",
-        "samples_7d": 13,
-        "samples_30d": 94,
+        "samples_7d": 15,
+        "samples_30d": 78,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
           {
             "ok": 0,
-            "total": 2
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
           },
           {
             "ok": 0,
@@ -10036,71 +8992,11 @@
           },
           {
             "ok": 0,
-            "total": 0
+            "total": 2
           },
           {
             "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
+            "total": 2
           },
           {
             "ok": 0,
@@ -10121,458 +9017,22 @@
           {
             "ok": 0,
             "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-25T01:00:18.975446+00:00",
+        "last_probe_ts": "2026-12-21T22:30:34.752265+00:00",
         "last_status": "bad_response"
       },
-      "~recursive/flint-latest:free": {
-        "uptime_7d": 0.3355,
-        "uptime_30d": 0.2863,
-        "rate_limited_7d": 103,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 155,
-        "samples_30d": 517,
-        "p50_latency_ms": 998,
-        "p95_latency_ms": 2992,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 3,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:34.652683+00:00",
-        "last_status": "ok"
-      },
-      "recursive/flint-v1.1:free": {
-        "uptime_7d": 0.298,
-        "uptime_30d": 0.2312,
-        "rate_limited_7d": 106,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 151,
-        "samples_30d": 506,
-        "p50_latency_ms": 897,
-        "p95_latency_ms": 5150,
-        "hourly_uptime": [
-          {
-            "ok": 7,
-            "total": 7
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 10,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T00:00:15.628044+00:00",
-        "last_status": "ok"
-      },
-      "stealth/tinsel-alpha": {
-        "uptime_7d": null,
-        "uptime_30d": 0.9318,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 44,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-08T17:30:37.075756+00:00",
-        "last_status": "not_found"
-      },
-      "meta/muse-ember-1.1:free": {
-        "uptime_7d": null,
-        "uptime_30d": 0.899,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 99,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-16T17:00:14.395663+00:00",
-        "last_status": "not_found"
-      },
-      "~z-ai/glm-latest:free": {
+      "canopylabs/orpheus-arabic-saudi": {
         "uptime_7d": 0.0,
         "uptime_30d": 0.0,
-        "rate_limited_7d": 13,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 13,
-        "samples_30d": 49,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "bad_response",
+        "samples_7d": 15,
+        "samples_30d": 78,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -10635,124 +9095,10 @@
           {
             "ok": 0,
             "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
           },
           {
             "ok": 0,
             "total": 1
-          }
-        ],
-        "last_probe_ts": "2026-12-22T23:00:17.942965+00:00",
-        "last_status": "rate_limited"
-      },
-      "z-ai/glm-5.3:free": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 13,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 13,
-        "samples_30d": 47,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
           },
           {
             "ok": 0,
@@ -10780,461 +9126,25 @@
           },
           {
             "ok": 0,
-            "total": 1
-          }
-        ],
-        "last_probe_ts": "2026-12-22T23:00:17.895317+00:00",
-        "last_status": "rate_limited"
-      },
-      "scaledown/toolcall-fast:free": {
-        "uptime_7d": null,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 15,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
+            "total": 2
           },
           {
             "ok": 0,
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-12-16T17:00:14.362975+00:00",
+        "last_probe_ts": "2026-12-21T22:30:34.751913+00:00",
         "last_status": "bad_response"
-      },
-      "google/lyria-4": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "quota_exhausted",
-        "samples_7d": 9,
-        "samples_30d": 22,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          }
-        ],
-        "last_probe_ts": "2026-12-24T01:00:15.714849+00:00",
-        "last_status": "quota_exhausted"
-      },
-      "prime-intellect/intellect-4:free": {
-        "uptime_7d": 0.0251,
-        "uptime_30d": 0.0251,
-        "rate_limited_7d": 233,
-        "down_reason_7d": "rate_limited",
-        "samples_7d": 239,
-        "samples_30d": 239,
-        "p50_latency_ms": 375,
-        "p95_latency_ms": 820,
-        "hourly_uptime": [
-          {
-            "ok": 1,
-            "total": 11
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 9
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 1,
-            "total": 8
-          },
-          {
-            "ok": 2,
-            "total": 11
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 2,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.566526+00:00",
-        "last_status": "rate_limited"
       }
     },
     "llm7": {
-      "deepseek-v4-flash-0731-fast": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "quota_exhausted",
-        "samples_7d": 15,
-        "samples_30d": 114,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          }
-        ],
-        "last_probe_ts": "2026-12-19T05:00:13.837529+00:00",
-        "last_status": "quota_exhausted"
-      },
       "gemma-3-27b": {
         "uptime_7d": null,
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": null,
         "samples_7d": 0,
-        "samples_30d": 325,
+        "samples_30d": 324,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -11338,19 +9248,39 @@
         "last_probe_ts": "2026-12-16T17:00:14.738420+00:00",
         "last_status": "quota_exhausted"
       },
-      "codestral-latest": {
-        "uptime_7d": null,
-        "uptime_30d": 0.944,
+      "deepseek-v4-flash-0731-fast": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
         "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 125,
+        "down_reason_7d": "quota_exhausted",
+        "samples_7d": 15,
+        "samples_30d": 113,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
           {
             "ok": 0,
-            "total": 0
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 1
           },
           {
             "ok": 0,
@@ -11418,35 +9348,15 @@
           },
           {
             "ok": 0,
-            "total": 0
+            "total": 2
           },
           {
             "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
+            "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-05T10:30:30.304171+00:00",
-        "last_status": "bad_response"
+        "last_probe_ts": "2026-12-19T05:00:13.837529+00:00",
+        "last_status": "quota_exhausted"
       },
       "gemma-4-uncensored": {
         "uptime_7d": 0.0,
@@ -11454,7 +9364,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
         "samples_7d": 15,
-        "samples_30d": 114,
+        "samples_30d": 113,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -11564,7 +9474,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
         "samples_7d": 8,
-        "samples_30d": 137,
+        "samples_30d": 136,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -11674,7 +9584,7 @@
         "rate_limited_7d": 0,
         "down_reason_7d": "quota_exhausted",
         "samples_7d": 8,
-        "samples_30d": 105,
+        "samples_30d": 104,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -11997,6 +9907,116 @@
         ],
         "last_probe_ts": "2026-12-25T01:30:36.241822+00:00",
         "last_status": "ok"
+      },
+      "codestral-latest": {
+        "uptime_7d": null,
+        "uptime_30d": 0.9435,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 124,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-05T10:30:30.304171+00:00",
+        "last_status": "bad_response"
       },
       "claude-fable-5-2": {
         "uptime_7d": 0.0,
@@ -20689,14 +18709,14 @@
         "last_status": "quota_exhausted"
       }
     },
-    "kilo": {
+    "openrouter": {
       "inclusionai/ling-3.2-flash:free": {
         "uptime_7d": null,
-        "uptime_30d": 0.0297,
+        "uptime_30d": 0.0612,
         "rate_limited_7d": 0,
         "down_reason_7d": null,
         "samples_7d": 0,
-        "samples_30d": 101,
+        "samples_30d": 98,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
@@ -20797,21 +18817,317 @@
             "total": 0
           }
         ],
-        "last_probe_ts": "2026-11-27T21:00:10.697446+00:00",
-        "last_status": "auth_error"
+        "last_probe_ts": "2026-11-27T21:00:10.723419+00:00",
+        "last_status": "not_found"
       },
-      "nvidia/nemotron-3.5-super-vl:free": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.014,
+      "nvidia/nemotron-3.5-lightning:free": {
+        "uptime_7d": 0.298,
+        "uptime_30d": 0.2325,
+        "rate_limited_7d": 106,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 151,
+        "samples_30d": 714,
+        "p50_latency_ms": 279,
+        "p95_latency_ms": 947,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 10,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T00:00:16.498345+00:00",
+        "last_status": "ok"
+      },
+      "baidu/ernie-5.5-flash-preview:free": {
+        "uptime_7d": null,
+        "uptime_30d": 0.2071,
         "rate_limited_7d": 0,
-        "down_reason_7d": "auth_error",
-        "samples_7d": 15,
-        "samples_30d": 429,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 309,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
         "hourly_uptime": [
           {
             "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-07T13:00:18.385274+00:00",
+        "last_status": "not_found"
+      },
+      "particle-ai/particle-1:free": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0887,
+        "rate_limited_7d": 13,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 13,
+        "samples_30d": 462,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
             "total": 2
           },
           {
@@ -20826,6 +19142,1124 @@
             "ok": 0,
             "total": 2
           },
+          {
+            "ok": 0,
+            "total": 1
+          }
+        ],
+        "last_probe_ts": "2026-12-22T23:00:17.708732+00:00",
+        "last_status": "rate_limited"
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b:free": {
+        "uptime_7d": 0.0854,
+        "uptime_30d": 0.202,
+        "rate_limited_7d": 137,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 246,
+        "samples_30d": 792,
+        "p50_latency_ms": 630,
+        "p95_latency_ms": 1202,
+        "hourly_uptime": [
+          {
+            "ok": 4,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 8,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 8,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.936622+00:00",
+        "last_status": "not_found"
+      },
+      "liquid/lfm-3-1.7b:free": {
+        "uptime_7d": 0.227,
+        "uptime_30d": 0.1958,
+        "rate_limited_7d": 126,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 163,
+        "samples_30d": 766,
+        "p50_latency_ms": 188,
+        "p95_latency_ms": 604,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 9
+          },
+          {
+            "ok": 9,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 8,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 11,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T01:30:33.838602+00:00",
+        "last_status": "ok"
+      },
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+        "uptime_7d": 0.3355,
+        "uptime_30d": 0.2966,
+        "rate_limited_7d": 103,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 155,
+        "samples_30d": 708,
+        "p50_latency_ms": 220,
+        "p95_latency_ms": 364,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 3,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T01:30:34.241742+00:00",
+        "last_status": "ok"
+      },
+      "recursive/flint-v1.0:free": {
+        "uptime_7d": null,
+        "uptime_30d": 0.2454,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 216,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-03T17:00:14.356165+00:00",
+        "last_status": "not_found"
+      },
+      "openrouter/free": {
+        "uptime_7d": 0.3355,
+        "uptime_30d": 0.392,
+        "rate_limited_7d": 103,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 155,
+        "samples_30d": 625,
+        "p50_latency_ms": 520,
+        "p95_latency_ms": 2014,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 3,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T01:30:35.109746+00:00",
+        "last_status": "ok"
+      },
+      "nvidia/nemotron-3.5-super-vl:free": {
+        "uptime_7d": 0.2956,
+        "uptime_30d": 0.2272,
+        "rate_limited_7d": 111,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 159,
+        "samples_30d": 744,
+        "p50_latency_ms": 451,
+        "p95_latency_ms": 867,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 12,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.253070+00:00",
+        "last_status": "ok"
+      },
+      "google/gemma-4-31b-it:free": {
+        "uptime_7d": 0.0174,
+        "uptime_30d": 0.013,
+        "rate_limited_7d": 283,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 288,
+        "samples_30d": 926,
+        "p50_latency_ms": 395,
+        "p95_latency_ms": 519,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 10
+          },
+          {
+            "ok": 1,
+            "total": 8
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 4
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.122870+00:00",
+        "last_status": "rate_limited"
+      },
+      "google/gemma-4-26b-a4b-it:free": {
+        "uptime_7d": 0.0165,
+        "uptime_30d": 0.0139,
+        "rate_limited_7d": 298,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 303,
+        "samples_30d": 1224,
+        "p50_latency_ms": 526,
+        "p95_latency_ms": 723,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 13
+          },
+          {
+            "ok": 2,
+            "total": 11
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 7
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:33.018789+00:00",
+        "last_status": "rate_limited"
+      },
+      "google/lyria-3-pro-preview": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "quota_exhausted",
+        "samples_7d": 15,
+        "samples_30d": 78,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 1
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-21T22:30:35.146661+00:00",
+        "last_status": "quota_exhausted"
+      },
+      "google/lyria-3-clip-preview": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "quota_exhausted",
+        "samples_7d": 15,
+        "samples_30d": 78,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 1
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-21T22:30:35.174089+00:00",
+        "last_status": "quota_exhausted"
+      },
+      "scaledown/toolcall:free": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "bad_response",
+        "samples_7d": 13,
+        "samples_30d": 94,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
           {
             "ok": 0,
             "total": 2
@@ -20900,6 +20334,22 @@
           },
           {
             "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
             "total": 2
           },
           {
@@ -20907,9 +20357,1001 @@
             "total": 2
           }
         ],
-        "last_probe_ts": "2026-12-19T05:00:13.536850+00:00",
-        "last_status": "auth_error"
+        "last_probe_ts": "2026-12-25T01:00:18.975446+00:00",
+        "last_status": "bad_response"
       },
+      "~recursive/flint-latest:free": {
+        "uptime_7d": 0.3355,
+        "uptime_30d": 0.2863,
+        "rate_limited_7d": 103,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 155,
+        "samples_30d": 517,
+        "p50_latency_ms": 998,
+        "p95_latency_ms": 2992,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 3,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T01:30:34.652683+00:00",
+        "last_status": "ok"
+      },
+      "recursive/flint-v1.1:free": {
+        "uptime_7d": 0.298,
+        "uptime_30d": 0.2312,
+        "rate_limited_7d": 106,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 151,
+        "samples_30d": 506,
+        "p50_latency_ms": 897,
+        "p95_latency_ms": 5150,
+        "hourly_uptime": [
+          {
+            "ok": 7,
+            "total": 7
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 10,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T00:00:15.628044+00:00",
+        "last_status": "ok"
+      },
+      "stealth/tinsel-alpha": {
+        "uptime_7d": null,
+        "uptime_30d": 0.9318,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 44,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-08T17:30:37.075756+00:00",
+        "last_status": "not_found"
+      },
+      "meta/muse-ember-1.1:free": {
+        "uptime_7d": null,
+        "uptime_30d": 0.899,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 99,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-16T17:00:14.395663+00:00",
+        "last_status": "not_found"
+      },
+      "~z-ai/glm-latest:free": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 13,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 13,
+        "samples_30d": 49,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 1
+          }
+        ],
+        "last_probe_ts": "2026-12-22T23:00:17.942965+00:00",
+        "last_status": "rate_limited"
+      },
+      "z-ai/glm-5.3:free": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 13,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 13,
+        "samples_30d": 47,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 1
+          }
+        ],
+        "last_probe_ts": "2026-12-22T23:00:17.895317+00:00",
+        "last_status": "rate_limited"
+      },
+      "scaledown/toolcall-fast:free": {
+        "uptime_7d": null,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 15,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-16T17:00:14.362975+00:00",
+        "last_status": "bad_response"
+      },
+      "google/lyria-4": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.0,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "quota_exhausted",
+        "samples_7d": 9,
+        "samples_30d": 22,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 1
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          }
+        ],
+        "last_probe_ts": "2026-12-24T01:00:15.714849+00:00",
+        "last_status": "quota_exhausted"
+      },
+      "prime-intellect/intellect-4:free": {
+        "uptime_7d": 0.025,
+        "uptime_30d": 0.025,
+        "rate_limited_7d": 234,
+        "down_reason_7d": "rate_limited",
+        "samples_7d": 240,
+        "samples_30d": 240,
+        "p50_latency_ms": 375,
+        "p95_latency_ms": 820,
+        "hourly_uptime": [
+          {
+            "ok": 1,
+            "total": 11
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 1,
+            "total": 8
+          },
+          {
+            "ok": 2,
+            "total": 11
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 2,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.826773+00:00",
+        "last_status": "rate_limited"
+      }
+    },
+    "kilo": {
       "nvidia/nemotron-3.5-lightning:free": {
         "uptime_7d": 0.0,
         "uptime_30d": 0.0234,
@@ -21900,6 +22342,226 @@
         "last_probe_ts": "2026-12-19T05:00:13.999747+00:00",
         "last_status": "auth_error"
       },
+      "inclusionai/ling-3.2-flash:free": {
+        "uptime_7d": null,
+        "uptime_30d": 0.02,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 100,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-11-27T21:00:10.697446+00:00",
+        "last_status": "auth_error"
+      },
+      "nvidia/nemotron-3.5-super-vl:free": {
+        "uptime_7d": 0.0,
+        "uptime_30d": 0.014,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "auth_error",
+        "samples_7d": 15,
+        "samples_30d": 428,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 1
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 2
+          }
+        ],
+        "last_probe_ts": "2026-12-19T05:00:13.536850+00:00",
+        "last_status": "auth_error"
+      },
       "scaledown/toolcall:free": {
         "uptime_7d": 0.0,
         "uptime_30d": 0.0,
@@ -22675,7 +23337,7 @@
         "uptime_30d": 0.0,
         "rate_limited_7d": 0,
         "down_reason_7d": "auth_error",
-        "samples_7d": 15,
+        "samples_7d": 14,
         "samples_30d": 20,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -22690,7 +23352,7 @@
           },
           {
             "ok": 0,
-            "total": 1
+            "total": 0
           },
           {
             "ok": 0,
@@ -22892,118 +23554,8 @@
       }
     },
     "nvidia": {
-      "mistralai/mistral-large-4-1t-a52b": {
-        "uptime_7d": null,
-        "uptime_30d": 0.6393,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 0,
-        "samples_30d": 280,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-15T10:30:30.917845+00:00",
-        "last_status": "bad_response"
-      },
       "minimaxai/minimax-m3.1-flash": {
-        "uptime_7d": 0.0267,
+        "uptime_7d": 0.0233,
         "uptime_30d": 0.2604,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
@@ -23021,7 +23573,7 @@
             "total": 12
           },
           {
-            "ok": 1,
+            "ok": 0,
             "total": 14
           },
           {
@@ -23109,667 +23661,7 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-25T02:00:24.447749+00:00",
-        "last_status": "timeout"
-      },
-      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9972,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 236,
-        "p95_latency_ms": 600,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.800511+00:00",
-        "last_status": "ok"
-      },
-      "nvidia/ising-calibration-1.5-31b": {
-        "uptime_7d": 0.0554,
-        "uptime_30d": 0.436,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "bad_response",
-        "samples_7d": 271,
-        "samples_30d": 578,
-        "p50_latency_ms": 1388,
-        "p95_latency_ms": 6222,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 4,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 3,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 4,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 13
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:14.502814+00:00",
-        "last_status": "bad_response"
-      },
-      "nvidia/nemotron-3.5-super-vl-120b-a12b": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9889,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 396,
-        "p95_latency_ms": 897,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:43.807005+00:00",
-        "last_status": "ok"
-      },
-      "poolside/laguna-xs-2.1": {
-        "uptime_7d": 0.8315,
-        "uptime_30d": 0.9562,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "timeout",
-        "samples_7d": 89,
-        "samples_30d": 365,
-        "p50_latency_ms": 195,
-        "p95_latency_ms": 4767,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 12,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 9,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 1,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 9,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:25.304019+00:00",
-        "last_status": "ok"
-      },
-      "nvidia/riva-translate-4b-instruct-v2": {
-        "uptime_7d": 0.03,
-        "uptime_30d": 0.2847,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "timeout",
-        "samples_7d": 300,
-        "samples_30d": 699,
-        "p50_latency_ms": 238,
-        "p95_latency_ms": 347,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:34.539711+00:00",
-        "last_status": "timeout"
-      },
-      "z-ai/glm-5.3-flash": {
-        "uptime_7d": 0.0214,
-        "uptime_30d": 0.0806,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "timeout",
-        "samples_7d": 281,
-        "samples_30d": 943,
-        "p50_latency_ms": 1110,
-        "p95_latency_ms": 6171,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 6
-          },
-          {
-            "ok": 0,
-            "total": 5
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 0,
-            "total": 12
-          },
-          {
-            "ok": 2,
-            "total": 14
-          },
-          {
-            "ok": 1,
-            "total": 10
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 0,
-            "total": 8
-          },
-          {
-            "ok": 1,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-25T02:00:45.517796+00:00",
+        "last_probe_ts": "2026-12-25T02:30:42.706522+00:00",
         "last_status": "timeout"
       },
       "nvidia/llama-3.1-nemotron-safety-guard-8b-v3": {
@@ -23777,7 +23669,7 @@
         "uptime_30d": 0.2704,
         "rate_limited_7d": 0,
         "down_reason_7d": "not_found",
-        "samples_7d": 221,
+        "samples_7d": 220,
         "samples_30d": 673,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -23792,7 +23684,7 @@
           },
           {
             "ok": 0,
-            "total": 9
+            "total": 8
           },
           {
             "ok": 0,
@@ -23882,13 +23774,123 @@
         "last_probe_ts": "2026-12-22T16:30:33.165652+00:00",
         "last_status": "not_found"
       },
+      "z-ai/glm-5.3-flash": {
+        "uptime_7d": 0.0213,
+        "uptime_30d": 0.0806,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "timeout",
+        "samples_7d": 282,
+        "samples_30d": 943,
+        "p50_latency_ms": 1110,
+        "p95_latency_ms": 6171,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 6
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 0,
+            "total": 8
+          },
+          {
+            "ok": 1,
+            "total": 14
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:31:02.787958+00:00",
+        "last_status": "timeout"
+      },
       "nvidia/nemotron-3-ultra-550b-a55b": {
-        "uptime_7d": 0.194,
-        "uptime_30d": 0.625,
+        "uptime_7d": 0.1931,
+        "uptime_30d": 0.6237,
         "rate_limited_7d": 0,
         "down_reason_7d": "bad_response",
-        "samples_7d": 201,
-        "samples_30d": 480,
+        "samples_7d": 202,
+        "samples_30d": 481,
         "p50_latency_ms": 552,
         "p95_latency_ms": 3990,
         "hourly_uptime": [
@@ -23902,7 +23904,7 @@
           },
           {
             "ok": 0,
-            "total": 5
+            "total": 6
           },
           {
             "ok": 0,
@@ -23989,7 +23991,7 @@
             "total": 8
           }
         ],
-        "last_probe_ts": "2026-12-25T02:00:14.959919+00:00",
+        "last_probe_ts": "2026-12-25T02:30:33.135815+00:00",
         "last_status": "not_found"
       },
       "nvidia/nemotron-3.5-lightning-30b-a3b": {
@@ -24103,12 +24105,12 @@
         "last_status": "ok"
       },
       "nvidia/nemotron-3.5-bolt-e4b": {
-        "uptime_7d": 0.0266,
-        "uptime_30d": 0.3409,
+        "uptime_7d": 0.0265,
+        "uptime_30d": 0.3405,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
-        "samples_7d": 301,
-        "samples_30d": 701,
+        "samples_7d": 302,
+        "samples_30d": 702,
         "p50_latency_ms": 268,
         "p95_latency_ms": 331,
         "hourly_uptime": [
@@ -24122,7 +24124,7 @@
           },
           {
             "ok": 0,
-            "total": 13
+            "total": 14
           },
           {
             "ok": 0,
@@ -24209,16 +24211,126 @@
             "total": 12
           }
         ],
-        "last_probe_ts": "2026-12-25T02:00:25.114671+00:00",
+        "last_probe_ts": "2026-12-25T02:30:43.174440+00:00",
         "last_status": "timeout"
+      },
+      "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9889,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 359,
+        "p50_latency_ms": 396,
+        "p95_latency_ms": 897,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T01:30:43.807005+00:00",
+        "last_status": "ok"
       },
       "stepfun-ai/step-5-preview": {
         "uptime_7d": 0.0062,
-        "uptime_30d": 0.2993,
+        "uptime_30d": 0.2989,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
         "samples_7d": 321,
-        "samples_30d": 695,
+        "samples_30d": 696,
         "p50_latency_ms": 3174,
         "p95_latency_ms": 3823,
         "hourly_uptime": [
@@ -24319,7 +24431,557 @@
             "total": 14
           }
         ],
-        "last_probe_ts": "2026-12-25T02:00:35.391920+00:00",
+        "last_probe_ts": "2026-12-25T02:30:53.285612+00:00",
+        "last_status": "timeout"
+      },
+      "mistralai/mistral-large-4-1t-a52b": {
+        "uptime_7d": null,
+        "uptime_30d": 0.6416,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 0,
+        "samples_30d": 279,
+        "p50_latency_ms": null,
+        "p95_latency_ms": null,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-15T10:30:30.917845+00:00",
+        "last_status": "bad_response"
+      },
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "uptime_7d": 1.0,
+        "uptime_30d": 0.9972,
+        "rate_limited_7d": 0,
+        "down_reason_7d": null,
+        "samples_7d": 84,
+        "samples_30d": 360,
+        "p50_latency_ms": 236,
+        "p95_latency_ms": 600,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.847680+00:00",
+        "last_status": "ok"
+      },
+      "nvidia/ising-calibration-1.5-31b": {
+        "uptime_7d": 0.0517,
+        "uptime_30d": 0.4343,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "bad_response",
+        "samples_7d": 271,
+        "samples_30d": 578,
+        "p50_latency_ms": 1030,
+        "p95_latency_ms": 6222,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 4,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 3,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 4,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 1,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 10
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 13
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:32.738796+00:00",
+        "last_status": "bad_response"
+      },
+      "poolside/laguna-xs-2.1": {
+        "uptime_7d": 0.8315,
+        "uptime_30d": 0.9562,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "timeout",
+        "samples_7d": 89,
+        "samples_30d": 365,
+        "p50_latency_ms": 195,
+        "p95_latency_ms": 4767,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 12,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 9,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 2
+          },
+          {
+            "ok": 1,
+            "total": 1
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 9,
+            "total": 14
+          },
+          {
+            "ok": 1,
+            "total": 2
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 0,
+            "total": 0
+          },
+          {
+            "ok": 14,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 0
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:43.252049+00:00",
+        "last_status": "ok"
+      },
+      "nvidia/riva-translate-4b-instruct-v2": {
+        "uptime_7d": 0.0267,
+        "uptime_30d": 0.2833,
+        "rate_limited_7d": 0,
+        "down_reason_7d": "timeout",
+        "samples_7d": 300,
+        "samples_30d": 699,
+        "p50_latency_ms": 242,
+        "p95_latency_ms": 347,
+        "hourly_uptime": [
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 2,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 12
+          },
+          {
+            "ok": 0,
+            "total": 14
+          },
+          {
+            "ok": 0,
+            "total": 12
+          }
+        ],
+        "last_probe_ts": "2026-12-25T02:30:52.759255+00:00",
         "last_status": "timeout"
       },
       "moonshotai/kimi-k3.1-pro": {
@@ -24327,7 +24989,7 @@
         "uptime_30d": 0.0386,
         "rate_limited_7d": 0,
         "down_reason_7d": "timeout",
-        "samples_7d": 101,
+        "samples_7d": 100,
         "samples_30d": 906,
         "p50_latency_ms": null,
         "p95_latency_ms": null,
@@ -24342,7 +25004,7 @@
           },
           {
             "ok": 0,
-            "total": 5
+            "total": 4
           },
           {
             "ok": 0,
@@ -25971,668 +26633,6 @@
         ],
         "last_probe_ts": "2026-12-24T01:00:25.772219+00:00",
         "last_status": "not_found"
-      }
-    },
-    "groq": {
-      "allam-2-7b": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 0.9861,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 322,
-        "p95_latency_ms": 406,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          }
-        ],
-        "last_probe_ts": "2026-12-24T23:30:32.887041+00:00",
-        "last_status": "ok"
-      },
-      "openai/gpt-oss-120b": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 1.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 268,
-        "p95_latency_ms": 407,
-        "hourly_uptime": [
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T00:30:32.951272+00:00",
-        "last_status": "ok"
-      },
-      "openai/gpt-oss-20b": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 1.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 360,
-        "p50_latency_ms": 252,
-        "p95_latency_ms": 460,
-        "hourly_uptime": [
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T00:30:33.022848+00:00",
-        "last_status": "ok"
-      },
-      "qwen/qwen3.8-27b": {
-        "uptime_7d": 1.0,
-        "uptime_30d": 1.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": null,
-        "samples_7d": 84,
-        "samples_30d": 359,
-        "p50_latency_ms": 162,
-        "p95_latency_ms": 812,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 14,
-            "total": 14
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-25T01:30:33.703143+00:00",
-        "last_status": "ok"
-      },
-      "canopylabs/orpheus-v1-english": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "bad_response",
-        "samples_7d": 15,
-        "samples_30d": 78,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-21T22:30:34.752265+00:00",
-        "last_status": "bad_response"
-      },
-      "canopylabs/orpheus-arabic-saudi": {
-        "uptime_7d": 0.0,
-        "uptime_30d": 0.0,
-        "rate_limited_7d": 0,
-        "down_reason_7d": "bad_response",
-        "samples_7d": 15,
-        "samples_30d": 78,
-        "p50_latency_ms": null,
-        "p95_latency_ms": null,
-        "hourly_uptime": [
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 0
-          },
-          {
-            "ok": 0,
-            "total": 1
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 2
-          },
-          {
-            "ok": 0,
-            "total": 0
-          }
-        ],
-        "last_probe_ts": "2026-12-21T22:30:34.751913+00:00",
-        "last_status": "bad_response"
       }
     },
     "zai": {
