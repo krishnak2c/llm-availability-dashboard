@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:25:56.259649+00:00",
+  "updated": "2026-12-25T18:41:51.865696+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -97,18 +97,18 @@
           "params_b": 7.0
         },
         {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "vision",
-            "reasoning"
+            "reasoning",
+            "prompt_caching"
           ],
-          "params_b": 27.0
+          "params_b": 120.0
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -125,18 +125,18 @@
           "params_b": 20.0
         },
         {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
             "function_calling",
             "tool_choice",
             "response_schema",
-            "reasoning",
-            "prompt_caching"
+            "vision",
+            "reasoning"
           ],
-          "params_b": 120.0
+          "params_b": 27.0
         }
       ],
       "error": null
@@ -157,19 +157,6 @@
       "name": "NVIDIA NIM",
       "url": "https://build.nvidia.com",
       "models": [
-        {
-          "id": "minimaxai/minimax-m3.1-flash",
-          "name": "minimaxai/minimax-m3.1-flash",
-          "context": 1048576,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "response_schema",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": null
-        },
         {
           "id": "nvidia/ising-calibration-1.5-31b",
           "name": "nvidia/ising-calibration-1.5-31b",
@@ -192,18 +179,6 @@
           "params_b": 550.0
         },
         {
-          "id": "nvidia/nemotron-3.5-bolt-e4b",
-          "name": "nvidia/nemotron-3.5-bolt-e4b",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
           "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
           "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
           "context": null,
@@ -221,13 +196,6 @@
             "response_schema"
           ],
           "params_b": 120.0
-        },
-        {
-          "id": "nvidia/riva-translate-4b-instruct-v2",
-          "name": "nvidia/riva-translate-4b-instruct-v2",
-          "context": null,
-          "limits": "40 req/min",
-          "params_b": 4.0
         },
         {
           "id": "poolside/laguna-xs-2.1",
@@ -249,17 +217,6 @@
             "reasoning"
           ],
           "params_b": 35.0
-        },
-        {
-          "id": "stepfun-ai/step-5-preview",
-          "name": "stepfun-ai/step-5-preview",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice"
-          ],
-          "params_b": null
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
@@ -633,21 +590,21 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [
-        {
-          "id": "~recursive/flint-latest:free",
-          "name": "Recursive: Flint Latest (free)",
-          "context": 262144,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [],
+      "models": [
+        {
+          "id": "flint-v1.1-free",
+          "name": "flint-v1.1-free",
+          "context": null,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "ollama": {

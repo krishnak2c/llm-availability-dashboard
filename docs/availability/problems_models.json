@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:25:56.259649+00:00",
+  "updated": "2026-12-25T18:41:51.865696+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -90,19 +90,6 @@
       "url": "https://build.nvidia.com",
       "models": [
         {
-          "id": "minimaxai/minimax-m3.1-flash",
-          "name": "minimaxai/minimax-m3.1-flash",
-          "context": 1048576,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "response_schema",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": null
-        },
-        {
           "id": "nvidia/ising-calibration-1.5-31b",
           "name": "nvidia/ising-calibration-1.5-31b",
           "context": null,
@@ -115,25 +102,6 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 550.0
-        },
-        {
-          "id": "nvidia/nemotron-3.5-bolt-e4b",
-          "name": "nvidia/nemotron-3.5-bolt-e4b",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema"
-          ],
-          "params_b": null
-        },
-        {
-          "id": "nvidia/riva-translate-4b-instruct-v2",
-          "name": "nvidia/riva-translate-4b-instruct-v2",
-          "context": null,
-          "limits": "40 req/min",
-          "params_b": 4.0
         },
         {
           "id": "poolside/laguna-xs-2.1",
@@ -155,17 +123,6 @@
             "reasoning"
           ],
           "params_b": 35.0
-        },
-        {
-          "id": "stepfun-ai/step-5-preview",
-          "name": "stepfun-ai/step-5-preview",
-          "context": null,
-          "limits": "40 req/min",
-          "capabilities": [
-            "function_calling",
-            "tool_choice"
-          ],
-          "params_b": null
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
