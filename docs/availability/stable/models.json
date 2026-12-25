@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:18:14.582436+00:00",
+  "updated": "2026-12-25T10:25:56.259649+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -90,18 +90,11 @@
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
-          "context": 131072,
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
           "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "reasoning",
-            "prompt_caching"
-          ],
-          "params_b": 120.0
+          "params_b": 7.0
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -132,11 +125,18 @@
           "params_b": 20.0
         },
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
+          "context": 131072,
           "limits": "varies per model",
-          "params_b": 7.0
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "reasoning",
+            "prompt_caching"
+          ],
+          "params_b": 120.0
         }
       ],
       "error": null
@@ -633,7 +633,15 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [],
+      "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "Recursive: Flint Latest (free)",
+          "context": 262144,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "zen": {
