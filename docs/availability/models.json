@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:40:24.124034+00:00",
+  "updated": "2026-12-27T13:10:41.724975+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -90,8 +90,8 @@
       "url": "https://console.groq.com",
       "models": [
         {
-          "id": "openai/gpt-oss-20b",
-          "name": "openai/gpt-oss-20b",
+          "id": "openai/gpt-oss-120b",
+          "name": "openai/gpt-oss-120b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
@@ -101,7 +101,7 @@
             "reasoning",
             "prompt_caching"
           ],
-          "params_b": 20.0
+          "params_b": 120.0
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -118,15 +118,8 @@
           "params_b": 27.0
         },
         {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
-        },
-        {
-          "id": "openai/gpt-oss-120b",
-          "name": "openai/gpt-oss-120b",
+          "id": "openai/gpt-oss-20b",
+          "name": "openai/gpt-oss-20b",
           "context": 131072,
           "limits": "varies per model",
           "capabilities": [
@@ -136,7 +129,14 @@
             "reasoning",
             "prompt_caching"
           ],
-          "params_b": 120.0
+          "params_b": 20.0
+        },
+        {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
         }
       ],
       "error": null
@@ -158,8 +158,8 @@
       "url": "https://build.nvidia.com",
       "models": [
         {
-          "id": "moonshotai/kimi-k3.1-pro",
-          "name": "moonshotai/kimi-k3.1-pro",
+          "id": "fastino/gliner2-pii",
+          "name": "fastino/gliner2-pii",
           "context": null,
           "limits": "40 req/min",
           "params_b": null
@@ -550,11 +550,39 @@
       "url": "https://llm7.io",
       "models": [
         {
+          "id": "ergo",
+          "name": "ergo",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gemini-3.6-flash",
+          "name": "gemini-3.6-flash",
+          "context": 512000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 31.0
+        },
+        {
+          "id": "glm-5.4",
+          "name": "glm-5.4",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
+          "id": "gpt-6.3-astra",
+          "name": "gpt-6.3-astra",
+          "context": 1050000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         },
         {
           "id": "gpt-oss:20b",
@@ -564,9 +592,9 @@
           "params_b": 20.0
         },
         {
-          "id": "kimi-k3",
-          "name": "kimi-k3",
-          "context": 512000,
+          "id": "minimax-m3.1-flash",
+          "name": "minimax-m3.1-flash",
+          "context": 975000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": null
         },
@@ -603,7 +631,15 @@
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [],
+      "models": [
+        {
+          "id": "jev-1.13-free",
+          "name": "jev-1.13-free",
+          "context": null,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "ollama": {
