@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:13:43.171845+00:00",
+  "updated": "2026-12-29T23:34:04.226588+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -34,9 +34,30 @@
           "params_b": 1.7
         },
         {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "context": 1048576,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
+        {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
           "context": 1000000,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
+          "name": "Z.ai: GLM Latest (free)",
+          "context": 1048576,
+          "limits": "20 req/min · 50 req/day",
+          "params_b": null
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "Z.ai: GLM 5.3 (free)",
+          "context": 1048576,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
         },
@@ -104,6 +125,20 @@
           "params_b": 120.0
         },
         {
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": 27.0
+        },
+        {
           "id": "allam-2-7b",
           "name": "allam-2-7b",
           "context": 4096,
@@ -123,20 +158,6 @@
             "prompt_caching"
           ],
           "params_b": 20.0
-        },
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": 27.0
         }
       ],
       "error": null
@@ -150,20 +171,21 @@
     "sambanova": {
       "name": "SambaNova",
       "url": "https://cloud.sambanova.ai",
-      "models": [],
+      "models": [
+        {
+          "id": "GLM-5.3",
+          "name": "GLM-5.3",
+          "context": 1048576,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "nvidia": {
       "name": "NVIDIA NIM",
       "url": "https://build.nvidia.com",
       "models": [
-        {
-          "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
-          "name": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
-          "context": null,
-          "limits": "40 req/min",
-          "params_b": 8.0
-        },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -442,6 +464,13 @@
           "params_b": 7.0
         },
         {
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "context": null,
+          "limits": "10k neurons/day",
+          "params_b": null
+        },
+        {
           "id": "@cf/zai-org/glm-4.7-flash",
           "name": "@cf/zai-org/glm-4.7-flash",
           "context": 131072,
@@ -550,11 +579,25 @@
       "url": "https://llm7.io",
       "models": [
         {
+          "id": "claude-haiku-4-5",
+          "name": "claude-haiku-4-5",
+          "context": 200000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
+        },
+        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
           "limits": "anonymous · 30 req/min with token",
           "params_b": 31.0
+        },
+        {
+          "id": "gpt-5.6-luna",
+          "name": "gpt-5.6-luna",
+          "context": 1000000,
+          "limits": "anonymous · 30 req/min with token",
+          "params_b": null
         },
         {
           "id": "gpt-oss:20b",
@@ -590,13 +633,29 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [],
+      "models": [
+        {
+          "id": "particle-ai/particle-1:free",
+          "name": "Particle AI: Particle-1 (free)",
+          "context": 1048576,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "zen": {
       "name": "OpenCode Zen",
       "url": "https://opencode.ai/zen",
-      "models": [],
+      "models": [
+        {
+          "id": "iceman-free",
+          "name": "iceman-free",
+          "context": null,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "ollama": {

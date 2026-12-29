@@ -10,6 +10,7 @@
     "nvidia-inkling2mini",
     "nvidia-qwen435ba3b",
     "nvidia-inkling2small",
+    "nvidia-nemotron3ultra550ba55b",
     "nvidia-glm53flash"
   ],
   "chain": [
@@ -74,6 +75,12 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
+      "id": "nvidia-nemotron3ultra550ba55b",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
       "id": "nvidia-glm53flash",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "z-ai/glm-5.3-flash",
@@ -94,6 +101,7 @@
     "mistral-Nemo-Instruct-2407",
     "nemotron-3-ultra-free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "poolside/laguna-xs-2.1",
