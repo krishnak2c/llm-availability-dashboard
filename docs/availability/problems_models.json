@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:16:20.687131+00:00",
+  "updated": "2026-12-30T16:58:38.836128+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -165,6 +165,122 @@
       "name": "Cloudflare AI",
       "url": "https://developers.cloudflare.com/workers-ai/",
       "models": [
+        {
+          "id": "@cf/openai/gpt-oss-120b",
+          "name": "@cf/openai/gpt-oss-120b",
+          "context": 128000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling",
+            "reasoning"
+          ],
+          "params_b": 120.0
+        },
+        {
+          "id": "@cf/meta/llama-guard-3-8b",
+          "name": "@cf/meta/llama-guard-3-8b",
+          "context": 131072,
+          "limits": "10k neurons/day",
+          "params_b": 8.0
+        },
+        {
+          "id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+          "name": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+          "context": 15000,
+          "limits": "10k neurons/day",
+          "params_b": 7.0
+        },
+        {
+          "id": "@cf/zai-org/glm-4.7-flash",
+          "name": "@cf/zai-org/glm-4.7-flash",
+          "context": 131072,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling",
+            "reasoning"
+          ],
+          "params_b": null
+        },
+        {
+          "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "name": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+          "context": 24000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling"
+          ],
+          "params_b": 70.0
+        },
+        {
+          "id": "@cf/ibm-granite/granite-4.0-h-micro",
+          "name": "@cf/ibm-granite/granite-4.0-h-micro",
+          "context": 131000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling"
+          ],
+          "params_b": null
+        },
+        {
+          "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+          "name": "@cf/qwen/qwen2.5-coder-32b-instruct",
+          "context": 32768,
+          "limits": "10k neurons/day",
+          "params_b": 32.0
+        },
+        {
+          "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+          "name": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+          "context": 128000,
+          "limits": "10k neurons/day",
+          "params_b": 27.0
+        },
+        {
+          "id": "@cf/google/gemma-4-26b-a4b-it",
+          "name": "@cf/google/gemma-4-26b-a4b-it",
+          "context": 256000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling",
+            "reasoning"
+          ],
+          "params_b": 26.0
+        },
+        {
+          "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+          "name": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+          "context": 128000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling"
+          ],
+          "params_b": 24.0
+        },
+        {
+          "id": "@cf/daily-co/phonellm-mini-alpha-2",
+          "name": "@cf/daily-co/phonellm-mini-alpha-2",
+          "context": null,
+          "limits": "10k neurons/day",
+          "params_b": null
+        },
+        {
+          "id": "@cf/qwen/qwen3.8-27b",
+          "name": "@cf/qwen/qwen3.8-27b",
+          "context": null,
+          "limits": "10k neurons/day",
+          "params_b": 27.0
+        },
+        {
+          "id": "@cf/openai/gpt-oss-20b",
+          "name": "@cf/openai/gpt-oss-20b",
+          "context": 128000,
+          "limits": "10k neurons/day",
+          "capabilities": [
+            "function_calling",
+            "reasoning"
+          ],
+          "params_b": 20.0
+        },
         {
           "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
           "name": "@cf/meta/llama-4-scout-17b-16e-instruct",
