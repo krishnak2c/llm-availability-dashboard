@@ -1,6 +1,5 @@
 {
   "order": [
-    "nvidia-nemotron35supervl120ba12b",
     "nvidia-nemotron3nanoomni30ba3breasoning",
     "nvidia-nemotron35lightning30ba3b",
     "llm7-gemma431b",
@@ -13,12 +12,6 @@
     "nvidia-glm53flash"
   ],
   "chain": [
-    {
-      "id": "nvidia-nemotron35supervl120ba12b",
-      "baseUrl": "https://integrate.api.nvidia.com/v1",
-      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-      "apiKeyEnv": "NIM_API_KEY"
-    },
     {
       "id": "nvidia-nemotron3nanoomni30ba3breasoning",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
@@ -95,7 +88,6 @@
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "poolside/laguna-xs-2.1",
     "qwen/qwen3.8-27b-free",
     "qwen/qwen4-35b-a3b",
