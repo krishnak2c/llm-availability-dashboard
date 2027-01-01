@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:33:15.152464+00:00",
+  "updated": "2027-01-01T06:48:31.325536+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -23,13 +23,6 @@
           "id": "recursive/flint-v1.1:free",
           "name": "Recursive: Flint 1.1 (free)",
           "context": 262144,
-          "limits": "20 req/min · 50 req/day",
-          "params_b": null
-        },
-        {
-          "id": "scaledown/toolcall:free",
-          "name": "ScaleDown: Toolcall (free)",
-          "context": 1000000,
           "limits": "20 req/min · 50 req/day",
           "params_b": null
         },
@@ -159,7 +152,7 @@
       "name": "Cerebras",
       "url": "https://cloud.cerebras.ai",
       "models": [],
-      "error": null
+      "error": "GET https://api.cerebras.ai/v1/models → HTTP Error 429: Too Many Requests"
     },
     "sambanova": {
       "name": "SambaNova",
@@ -557,20 +550,6 @@
       "url": "https://llm7.io",
       "models": [
         {
-          "id": "XiaomiMiMo/MiMo-V2.6-Flash",
-          "name": "XiaomiMiMo/MiMo-V2.6-Flash",
-          "context": 1024000,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
-          "id": "XiaomiMiMo/MiMo-V2.6-Pro",
-          "name": "XiaomiMiMo/MiMo-V2.6-Pro",
-          "context": null,
-          "limits": "anonymous · 30 req/min with token",
-          "params_b": null
-        },
-        {
           "id": "gemma4:31b",
           "name": "gemma4:31b",
           "context": 256000,
@@ -611,15 +590,7 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [
-        {
-          "id": "scaledown/toolcall:free",
-          "name": "ScaleDown: Toolcall (free)",
-          "context": 1000000,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     },
     "zen": {
@@ -631,64 +602,13 @@
     "ollama": {
       "name": "Ollama Cloud",
       "url": "https://ollama.com",
-      "models": [
-        {
-          "id": "gpt-oss:120b",
-          "name": "gpt-oss:120b",
-          "context": null,
-          "limits": "free tier",
-          "params_b": 120.0
-        },
-        {
-          "id": "gpt-oss:20b",
-          "name": "gpt-oss:20b",
-          "context": null,
-          "limits": "free tier",
-          "params_b": 20.0
-        },
-        {
-          "id": "nemotron-3-ultra",
-          "name": "nemotron-3-ultra",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "gemma4:31b",
-          "name": "gemma4:31b",
-          "context": null,
-          "limits": "free tier",
-          "params_b": 31.0
-        },
-        {
-          "id": "nemotron-3-super",
-          "name": "nemotron-3-super",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        },
-        {
-          "id": "nemotron-3-nano:30b",
-          "name": "nemotron-3-nano:30b",
-          "context": null,
-          "limits": "free tier",
-          "params_b": 30.0
-        }
-      ],
+      "models": [],
       "error": null
     },
     "orca": {
       "name": "Orca Router",
       "url": "https://orcarouter.ai",
-      "models": [
-        {
-          "id": "deepseek/deepseek-v4.1-flash-1214-free",
-          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (Free)",
-          "context": null,
-          "limits": "free tier",
-          "params_b": null
-        }
-      ],
+      "models": [],
       "error": null
     }
   }
