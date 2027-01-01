@@ -1,5 +1,3 @@
-{"ts": "2026-12-02T13:30:35.049538+00:00", "provider": "zai", "model": "glm-4.5-flash", "status": "ok", "http": 200, "latency_ms": 8087, "err": null}
-{"ts": "2026-12-02T13:30:37.599973+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-4-scout-17b-16e-instruct", "status": "timeout", "http": null, "latency_ms": 10024, "err": "The read operation timed out"}
 {"ts": "2026-12-02T14:00:15.434679+00:00", "provider": "openrouter", "model": "particle-ai/particle-1:free", "status": "not_found", "http": 404, "latency_ms": 157, "err": "{\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: particle-ai/particle-1\",\"code\":404},\"user_id\":\"user_3FMCjgoMidO90i989XHZ5q4CkKa\"}"}
 {"ts": "2026-12-02T14:00:15.437028+00:00", "provider": "kilo", "model": "scaledown/toolcall:free", "status": "auth_error", "http": 401, "latency_ms": 155, "err": "{\"error\":{\"code\":\"INVALID_TOKEN\",\"message\":\"Your authentication token is invalid. Please sign in again.\"},\"error_type\":\"authentication_required\"}"}
 {"ts": "2026-12-02T14:00:15.454193+00:00", "provider": "openrouter", "model": "scaledown/toolcall:free", "status": "bad_response", "http": 400, "latency_ms": 177, "err": "{\"error\":{\"message\":\"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice\",\"code\":400,\"metadata\":{\"provider_name\":\"ScaleDown\"}},\"user_id\":\"user_3FMCjgoMidO90i9"}
@@ -46329,3 +46327,19 @@
 {"ts": "2027-01-01T13:30:31.294534+00:00", "provider": "nvidia", "model": "thinkingmachines/inkling-2-mini", "status": "ok", "http": 200, "latency_ms": 944, "err": null}
 {"ts": "2027-01-01T13:30:31.622876+00:00", "provider": "llm7", "model": "mistral-Nemo-Instruct-2407", "status": "ok", "http": 200, "latency_ms": 1271, "err": null}
 {"ts": "2027-01-01T13:30:31.881137+00:00", "provider": "cloudflare", "model": "@cf/openai/gpt-oss-120b", "status": "ok", "http": 200, "latency_ms": 1530, "err": null}
+{"ts": "2027-01-01T14:00:11.607008+00:00", "provider": "openrouter", "model": "prime-intellect/intellect-4:free", "status": "rate_limited", "http": 429, "latency_ms": 175, "err": null}
+{"ts": "2027-01-01T14:00:11.661436+00:00", "provider": "openrouter", "model": "~recursive/flint-latest:free", "status": "rate_limited", "http": 429, "latency_ms": 228, "err": null}
+{"ts": "2027-01-01T14:00:11.665730+00:00", "provider": "openrouter", "model": "liquid/lfm-3-1.7b:free", "status": "rate_limited", "http": 429, "latency_ms": 58, "err": null}
+{"ts": "2027-01-01T14:00:11.669409+00:00", "provider": "nvidia", "model": "poolside/laguna-xs-2.1", "status": "ok", "http": 200, "latency_ms": 235, "err": null}
+{"ts": "2027-01-01T14:00:11.713986+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "status": "rate_limited", "http": 429, "latency_ms": 48, "err": null}
+{"ts": "2027-01-01T14:00:11.721522+00:00", "provider": "openrouter", "model": "nvidia/nemotron-3.5-super-vl:free", "status": "rate_limited", "http": 429, "latency_ms": 59, "err": null}
+{"ts": "2027-01-01T14:00:11.760731+00:00", "provider": "openrouter", "model": "google/gemma-4-26b-a4b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 46, "err": null}
+{"ts": "2027-01-01T14:00:11.822340+00:00", "provider": "mistral", "model": "codestral-latest", "status": "ok", "http": 200, "latency_ms": 388, "err": null}
+{"ts": "2027-01-01T14:00:11.832796+00:00", "provider": "mistral", "model": "ministral-14b-latest", "status": "ok", "http": 200, "latency_ms": 398, "err": null}
+{"ts": "2027-01-01T14:00:11.861360+00:00", "provider": "openrouter", "model": "google/gemma-4-31b-it:free", "status": "rate_limited", "http": 429, "latency_ms": 139, "err": null}
+{"ts": "2027-01-01T14:00:11.892073+00:00", "provider": "openrouter", "model": "openrouter/free", "status": "rate_limited", "http": 429, "latency_ms": 131, "err": null}
+{"ts": "2027-01-01T14:00:11.975749+00:00", "provider": "nvidia", "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", "status": "ok", "http": 200, "latency_ms": 542, "err": null}
+{"ts": "2027-01-01T14:00:12.089102+00:00", "provider": "cloudflare", "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "status": "ok", "http": 200, "latency_ms": 654, "err": null}
+{"ts": "2027-01-01T14:00:12.185852+00:00", "provider": "cloudflare", "model": "@cf/google/gemma-4-26b-a4b-it", "status": "ok", "http": 200, "latency_ms": 750, "err": null}
+{"ts": "2027-01-01T14:00:12.432768+00:00", "provider": "cloudflare", "model": "@cf/mistralai/mistral-small-3.1-24b-instruct", "status": "ok", "http": 200, "latency_ms": 343, "err": null}
+{"ts": "2027-01-01T14:00:12.952279+00:00", "provider": "cloudflare", "model": "@cf/daily-co/phonellm-mini-alpha-2", "status": "ok", "http": 200, "latency_ms": 766, "err": null}
