@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:48:31.325536+00:00",
+  "updated": "2027-01-01T17:21:51.442004+00:00",
   "providers": {
     "openrouter": {
       "name": "OpenRouter",
@@ -97,6 +97,27 @@
       "url": "https://console.groq.com",
       "models": [
         {
+          "id": "allam-2-7b",
+          "name": "allam-2-7b",
+          "context": 4096,
+          "limits": "varies per model",
+          "params_b": 7.0
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "qwen/qwen3.8-27b",
+          "context": 131072,
+          "limits": "varies per model",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": 27.0
+        },
+        {
           "id": "openai/gpt-oss-20b",
           "name": "openai/gpt-oss-20b",
           "context": 131072,
@@ -123,27 +144,6 @@
             "prompt_caching"
           ],
           "params_b": 120.0
-        },
-        {
-          "id": "allam-2-7b",
-          "name": "allam-2-7b",
-          "context": 4096,
-          "limits": "varies per model",
-          "params_b": 7.0
-        },
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "qwen/qwen3.8-27b",
-          "context": 131072,
-          "limits": "varies per model",
-          "capabilities": [
-            "function_calling",
-            "tool_choice",
-            "response_schema",
-            "vision",
-            "reasoning"
-          ],
-          "params_b": 27.0
         }
       ],
       "error": null
@@ -152,7 +152,7 @@
       "name": "Cerebras",
       "url": "https://cloud.cerebras.ai",
       "models": [],
-      "error": "GET https://api.cerebras.ai/v1/models → HTTP Error 429: Too Many Requests"
+      "error": null
     },
     "sambanova": {
       "name": "SambaNova",
@@ -164,6 +164,19 @@
       "name": "NVIDIA NIM",
       "url": "https://build.nvidia.com",
       "models": [
+        {
+          "id": "minimaxai/minimax-m3.1-flash",
+          "name": "minimaxai/minimax-m3.1-flash",
+          "context": 1048576,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "response_schema",
+            "vision",
+            "reasoning"
+          ],
+          "params_b": null
+        },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
@@ -177,6 +190,18 @@
           "context": null,
           "limits": "40 req/min",
           "params_b": 550.0
+        },
+        {
+          "id": "nvidia/nemotron-3.5-bolt-e4b",
+          "name": "nvidia/nemotron-3.5-bolt-e4b",
+          "context": null,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice",
+            "response_schema"
+          ],
+          "params_b": null
         },
         {
           "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -198,6 +223,13 @@
           "params_b": 120.0
         },
         {
+          "id": "nvidia/riva-translate-4b-instruct-v2",
+          "name": "nvidia/riva-translate-4b-instruct-v2",
+          "context": null,
+          "limits": "40 req/min",
+          "params_b": 4.0
+        },
+        {
           "id": "poolside/laguna-xs-2.1",
           "name": "poolside/laguna-xs-2.1",
           "context": null,
@@ -217,6 +249,17 @@
             "reasoning"
           ],
           "params_b": 35.0
+        },
+        {
+          "id": "stepfun-ai/step-5-preview",
+          "name": "stepfun-ai/step-5-preview",
+          "context": null,
+          "limits": "40 req/min",
+          "capabilities": [
+            "function_calling",
+            "tool_choice"
+          ],
+          "params_b": null
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
@@ -590,7 +633,15 @@
     "kilo": {
       "name": "Kilo Code",
       "url": "https://kilo.code",
-      "models": [],
+      "models": [
+        {
+          "id": "~recursive/flint-latest:free",
+          "name": "Recursive: Flint Latest (free)",
+          "context": 262144,
+          "limits": "free tier",
+          "params_b": null
+        }
+      ],
       "error": null
     },
     "zen": {
