@@ -8,9 +8,16 @@
     "nvidia-inkling2mini",
     "nvidia-lagunaxs21",
     "nvidia-qwen435ba3b",
+    "zai-glm45flash",
+    "openrouter-openrouterfree",
+    "openrouter-nemotron35supervl",
+    "openrouter-~recursiveflintlatest",
+    "openrouter-nemotron35lightning",
+    "openrouter-recursiveflintv11",
     "nvidia-inkling2small",
     "nvidia-nemotron3ultra550ba55b",
-    "nvidia-glm53flash"
+    "nvidia-glm53flash",
+    "openrouter-primeintellectintellect4"
   ],
   "chain": [
     {
@@ -62,6 +69,42 @@
       "apiKeyEnv": "NIM_API_KEY"
     },
     {
+      "id": "zai-glm45flash",
+      "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-4.5-flash",
+      "apiKeyEnv": "ZAI_API_KEY"
+    },
+    {
+      "id": "openrouter-openrouterfree",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "openrouter/free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "openrouter-nemotron35supervl",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "openrouter-~recursiveflintlatest",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "~recursive/flint-latest:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "openrouter-nemotron35lightning",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
+      "id": "openrouter-recursiveflintv11",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "recursive/flint-v1.1:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
+    },
+    {
       "id": "nvidia-inkling2small",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "thinkingmachines/inkling-2-small",
@@ -78,6 +121,12 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "model": "z-ai/glm-5.3-flash",
       "apiKeyEnv": "NIM_API_KEY"
+    },
+    {
+      "id": "openrouter-primeintellectintellect4",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "model": "prime-intellect/intellect-4:free",
+      "apiKeyEnv": "OPENROUTER_API_KEY"
     }
   ],
   "modelAllowlist": [
@@ -85,6 +134,7 @@
     "deepseek-v4-flash-free",
     "deepseek/deepseek-v4-pro-free",
     "gemma4:31b",
+    "glm-4.5-flash",
     "hy3",
     "hy3-free",
     "laguna-s-2.1-free",
@@ -95,14 +145,20 @@
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "nvidia/nemotron-3.5-lightning:free",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "openrouter/free",
     "poolside/laguna-xs-2.1",
+    "prime-intellect/intellect-4:free",
     "qwen/qwen3.8-27b-free",
     "qwen/qwen4-35b-a3b",
+    "recursive/flint-v1.1:free",
     "thinkingmachines/inkling",
     "thinkingmachines/inkling-2-mini",
     "thinkingmachines/inkling-2-small",
     "z-ai/glm-5.2",
-    "z-ai/glm-5.3-flash"
+    "z-ai/glm-5.3-flash",
+    "~recursive/flint-latest:free"
   ]
 }
